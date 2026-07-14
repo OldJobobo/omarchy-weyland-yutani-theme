@@ -1,0 +1,15 @@
+themes {
+    current {
+        fg "#FDDA00"
+        bg "#000000"
+        black "#000000"
+        red "#C84F3D"
+        green "#49C580"
+        yellow "#ADD341"
+        blue "#548D58"
+        magenta "#DA9A4E"
+        cyan "#BDE880"
+        white "#F6F6EA"
+        orange "#C8A350"
+    }
+}

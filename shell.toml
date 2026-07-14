@@ -1,0 +1,144 @@
+# Weyland-Yutani shell surfaces: black industrial panels, green corporate
+# focus, yellow information text, and explicit red fault states.
+
+[bar]
+background = "#000000"
+background-alpha = 0.98
+text = "#FDDA00"
+active = "#C84F3D"
+scale-with-font = true
+size-horizontal = 27
+size-vertical = 29
+
+[hyprland]
+active-border = "rgba(548d58ee) rgba(5ea664ee) 90deg"
+active-border-foreground = "rgba(548d58ee) rgba(bde880ee) 90deg"
+
+[controls]
+normal-color = "#FDDA00"
+normal-fill-alpha = 0.03
+normal-border = "#686163"
+normal-border-width = 1
+normal-border-alpha = 0.48
+hover-cursor-color = "#CEFF7F"
+hover-cursor-fill-alpha = 0.08
+hover-cursor-border = "#BDE880"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.60
+focus-color = "#F6F6EA"
+focus-fill-alpha = 0.12
+focus-border = "#5EA664"
+focus-border-width = 1
+focus-border-alpha = 0.92
+selected-color = "#F6F6EA"
+selected-fill-alpha = 0.18
+selected-border = "#548D58"
+selected-border-width = 1
+selected-border-alpha = 0.85
+pressed-fill-alpha = 0.24
+selection-fill-alpha = 0.38
+
+[spacing]
+scale = 0.96
+scale-with-font = true
+control-gap = 7
+control-padding-x = 10
+control-padding-y = 5
+control-height = 28
+popup-row-height = 28
+row-gap = 6
+row-padding-x = 12
+panel-gap = 12
+panel-padding = 16
+popup-padding = 12
+
+[font]
+base-size = 12
+
+[popups]
+background = "#000000"
+background-alpha = 0.97
+text = "#FDDA00"
+border = "hyprland.active-border"
+border-alpha = 0.90
+border-width = 2
+
+[tooltip]
+background = "#000000"
+background-alpha = 0.97
+text = "#FFF86C"
+border = "#686163"
+border-alpha = 0.72
+
+[notifications]
+background = "#000000"
+background-alpha = 0.97
+text = "#FDDA00"
+border = "hyprland.active-border"
+border-alpha = 0.90
+border-width = 2
+countdown = "#ADD341"
+
+[launcher]
+background = "#000000"
+background-alpha = 0.96
+text = "#686163"
+border = "hyprland.active-border"
+border-alpha = 0.92
+scrim = "#000000"
+scrim-alpha = 0.70
+selected-background = "#548D58"
+selected-background-alpha = 0.28
+selected-text = "#F6F6EA"
+selected-border = "#5EA664"
+selected-border-alpha = 0.95
+selected-border-width = "0 0 0 3"
+
+[menu]
+background = "#000000"
+background-alpha = 0.97
+text = "#686163"
+border = "hyprland.active-border"
+border-alpha = 0.90
+scrim = "#000000"
+scrim-alpha = 0.64
+selected-background = "#548D58"
+selected-background-alpha = 0.24
+selected-text = "#F6F6EA"
+selected-border = "#5EA664"
+selected-border-alpha = 0.92
+selected-border-width = "0 0 0 3"
+
+[polkit]
+background = "#000000"
+background-alpha = 0.98
+text = "#FDDA00"
+text-error = "#E66A55"
+border = "hyprland.active-border"
+border-error = "#C84F3D"
+border-alpha = 0.92
+scrim = "#000000"
+scrim-alpha = 0.72
+accent = "#548D58"
+
+[lock]
+background = "#000000"
+background-alpha = 0.88
+text = "#FDDA00"
+placeholder = "#686163"
+text-error = "#E66A55"
+border = "#686163"
+border-active = "#5EA664"
+border-error = "#C84F3D"
+border-alpha = 0.94
+selection = "#548D58"
+selection-alpha = 0.48
+
+[image-picker]
+scrim = "#000000"
+scrim-alpha = 0.72
+text = "#FDDA00"
+selected-border = "#5EA664"
+selected-border-alpha = 1.0
+unselected-border = "#686163"
+unselected-border-alpha = 0.58

@@ -1,0 +1,20 @@
+{
+    "name": "weyland-yutani-theme",
+    "displayName": "Weyland-Yutani Theme",
+    "description": "Weyland-Yutani industrial color theme for Omarchy",
+    "publisher": "local",
+    "version": "1.0.0",
+    "engines": {
+        "vscode": "^1.70.0"
+    },
+    "categories": ["Themes"],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Weyland-Yutani",
+                "uiTheme": "vs-dark",
+                "path": "./themes/aether-color-theme.json"
+            }
+        ]
+    }
+}

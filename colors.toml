@@ -1,0 +1,65 @@
+# Weyland-Yutani: black corporate hardware, hazard yellow, and terminal green.
+# Semantic roles are the source of truth; color0-color15 mirror them for
+# compatibility with older Omarchy integrations.
+mode = "dark"
+
+accent = "#548D58"
+hyprland_active_border = "rgba(548d58ee) rgba(5ea664ee) 90deg"
+hyprland_inactive_border = "rgba(68616388)"
+
+bg = "#000000"
+dark_bg = "#000000"
+darker_bg = "#000000"
+lighter_bg = "#1A1A1A"
+selection = "#686163"
+muted = "#686163"
+dark_fg = "#686163"
+fg = "#FDDA00"
+light_fg = "#FFF86C"
+bright_fg = "#F6F6EA"
+
+# Semantic states stay inside the theme's original industrial lane.
+red = "#C84F3D"       # error / destructive / fault
+green = "#49C580"     # success / live / connected
+yellow = "#ADD341"    # warning / caution: neon green-yellow blend
+error = "#C84F3D"
+success = "#49C580"
+warning = "#ADD341"
+blue = "#548D58"      # functions / info / corporate green
+magenta = "#DA9A4E"   # alternate warm accent
+cyan = "#BDE880"      # hints / telemetry
+orange = "#C8A350"    # changed / pending
+brown = "#AC8F4F"
+
+bright_red = "#E66A55"
+bright_green = "#66DF99"
+bright_yellow = "#C6EE5F"
+bright_blue = "#5EA664"
+bright_magenta = "#FDAB42"
+bright_cyan = "#CEFF7F"
+
+# Legacy aliases used by older templates and third-party hooks.
+background = "#000000"
+foreground = "#FDDA00"
+cursor = "#FDDA00"
+selection_foreground = "#000000"
+selection_background = "#548D58"
+active_border_color = "#5EA664"
+active_tab_background = "#548D58"
+
+color0 = "#000000"
+color1 = "#C84F3D"
+color2 = "#49C580"
+color3 = "#ADD341"
+color4 = "#548D58"
+color5 = "#DA9A4E"
+color6 = "#BDE880"
+color7 = "#FDDA00"
+color8 = "#686163"
+color9 = "#E66A55"
+color10 = "#66DF99"
+color11 = "#C6EE5F"
+color12 = "#5EA664"
+color13 = "#FDAB42"
+color14 = "#CEFF7F"
+color15 = "#F6F6EA"

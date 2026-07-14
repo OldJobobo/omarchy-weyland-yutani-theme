@@ -1,0 +1,26 @@
+name: Weyland-Yutani
+accent: "#548D58"
+cursor: "#548D58"
+background: "#000000"
+foreground: "#FDDA00"
+details: darker
+
+terminal_colors:
+  normal:
+    black:   "#000000"
+    red:     "#C84F3D"
+    green:   "#49C580"
+    yellow:  "#ADD341"
+    blue:    "#548D58"
+    magenta: "#DA9A4E"
+    cyan:    "#BDE880"
+    white:   "#FDDA00"
+  bright:
+    black:   "#686163"
+    red:     "#E66A55"
+    green:   "#66DF99"
+    yellow:  "#C6EE5F"
+    blue:    "#5EA664"
+    magenta: "#FDAB42"
+    cyan:    "#CEFF7F"
+    white:   "#F6F6EA"

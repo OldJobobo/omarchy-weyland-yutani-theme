@@ -1,0 +1,70 @@
+/* Weyland-Yutani Aether/GTK override */
+
+@define-color background #000000;
+@define-color foreground #FDDA00;
+@define-color accent #548D58;
+
+@define-color black #000000;
+@define-color red #C84F3D;
+@define-color green #49C580;
+@define-color yellow #ADD341;
+@define-color blue #548D58;
+@define-color magenta #DA9A4E;
+@define-color cyan #BDE880;
+@define-color white #FDDA00;
+@define-color bright_black #686163;
+@define-color bright_red #E66A55;
+@define-color bright_green #66DF99;
+@define-color bright_yellow #C6EE5F;
+@define-color bright_blue #5EA664;
+@define-color bright_magenta #FDAB42;
+@define-color bright_cyan #CEFF7F;
+@define-color bright_white #F6F6EA;
+
+@define-color accent_bg_color @accent;
+@define-color accent_fg_color @black;
+@define-color accent_color @accent;
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @black;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @black;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @black;
+@define-color headerbar_fg_color @foreground;
+@define-color card_bg_color @black;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @black;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @background;
+@define-color dialog_fg_color @foreground;
+
+@define-color destructive_bg_color @red;
+@define-color destructive_fg_color @bright_white;
+@define-color success_bg_color @green;
+@define-color success_fg_color @black;
+@define-color warning_bg_color @yellow;
+@define-color warning_fg_color @black;
+@define-color error_bg_color @red;
+@define-color error_fg_color @bright_white;
+
+@define-color theme_bg_color @background;
+@define-color theme_fg_color @foreground;
+@define-color theme_base_color @black;
+@define-color theme_text_color @foreground;
+@define-color theme_selected_bg_color @accent;
+@define-color theme_selected_fg_color @black;
+@define-color insensitive_bg_color alpha(@background, 0.6);
+@define-color insensitive_fg_color @bright_black;
+@define-color borders alpha(@accent, 0.26);
+
+@define-color link_color @blue;
+@define-color link_visited_color @magenta;
+@define-color selection_bg_color @accent;
+@define-color selection_fg_color @black;
+@define-color placeholder_text_color alpha(@foreground, 0.55);
+@define-color dim_label_color alpha(@foreground, 0.62);
+
+* {
+    border-radius: 0;
+}
