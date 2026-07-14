@@ -1,93 +1,93 @@
 # Main background, empty for terminal default, need to be empty if you want transparent background
-theme[main_bg]="#000000"
+theme[main_bg]="#0A0C0A"
 
 # Main text color
-theme[main_fg]="#FDDA00"
+theme[main_fg]="#C9C3B2"
 
 # Title color for boxes
-theme[title]="#FDDA00"
+theme[title]="#C9C3B2"
 
 # Highlight color for keyboard shortcuts
-theme[hi_fg]="#548D58"
+theme[hi_fg]="#D8C638"
 
 # Background color of selected item in processes box
-theme[selected_bg]="#686163"
+theme[selected_bg]="#24372E"
 
 # Foreground color of selected item in processes box
-theme[selected_fg]="#548D58"
+theme[selected_fg]="#FBFBF3"
 
 # Color of inactive/disabled text
-theme[inactive_fg]="#686163"
+theme[inactive_fg]="#536059"
 
 # Color of text appearing on top of graphs, i.e uptime and current network graph scaling
-theme[graph_text]="#FFF86C"
+theme[graph_text]="#E0DCCB"
 
 # Background color of the percentage meters
-theme[meter_bg]="#686163"
+theme[meter_bg]="#24372E"
 
 # Misc colors for processes box including mini cpu graphs, details memory graph and details status text
-theme[proc_misc]="#FFF86C"
+theme[proc_misc]="#E0DCCB"
 
 # CPU, Memory, Network, Proc box outline colors
-theme[cpu_box]="#DA9A4E"
-theme[mem_box]="#49C580"
-theme[net_box]="#C84F3D"
-theme[proc_box]="#548D58"
+theme[cpu_box]="#D47A22"
+theme[mem_box]="#45A86F"
+theme[net_box]="#56B997"
+theme[proc_box]="#D8C638"
 
 # Box divider line and small boxes line color
-theme[div_line]="#686163"
+theme[div_line]="#536059"
 
 # Temperature graph color (Green -> Yellow -> Red)
-theme[temp_start]="#49C580"
-theme[temp_mid]="#ADD341"
-theme[temp_end]="#C84F3D"
+theme[temp_start]="#45A86F"
+theme[temp_mid]="#D8C638"
+theme[temp_end]="#E86F32"
 
-# CPU graph colors (Teal -> Blue -> Magenta)
-theme[cpu_start]="#BDE880"
-theme[cpu_mid]="#548D58"
-theme[cpu_end]="#DA9A4E"
+# CPU graph colors (Teal -> Yellow -> Orange)
+theme[cpu_start]="#56B997"
+theme[cpu_mid]="#D8C638"
+theme[cpu_end]="#E86F32"
 
 # Mem/Disk free meter
-theme[free_start]="#DA9A4E"
-theme[free_mid]="#548D58"
-theme[free_end]="#BDE880"
+theme[free_start]="#45A86F"
+theme[free_mid]="#56B997"
+theme[free_end]="#70D9B0"
 
 # Mem/Disk cached meter
-theme[cached_start]="#548D58"
-theme[cached_mid]="#BDE880"
-theme[cached_end]="#DA9A4E"
+theme[cached_start]="#33806A"
+theme[cached_mid]="#56B997"
+theme[cached_end]="#A89013"
 
 # Mem/Disk available meter
-theme[available_start]="#ADD341"
-theme[available_mid]="#C84F3D"
-theme[available_end]="#C84F3D"
+theme[available_start]="#45A86F"
+theme[available_mid]="#D8C638"
+theme[available_end]="#E86F32"
 
-# Mem/Disk used meter (Green -> Teal -> Blue)
-theme[used_start]="#49C580"
-theme[used_mid]="#BDE880"
-theme[used_end]="#548D58"
+# Mem/Disk used meter (Green -> Orange -> Fault)
+theme[used_start]="#45A86F"
+theme[used_mid]="#D47A22"
+theme[used_end]="#B95424"
 
 # Download graph colors
-theme[download_start]="#ADD341"
-theme[download_mid]="#C84F3D"
-theme[download_end]="#C84F3D"
+theme[download_start]="#56B997"
+theme[download_mid]="#D8C638"
+theme[download_end]="#D47A22"
 
-# Upload graph colors (Green -> Teal -> Blue)
-theme[upload_start]="#49C580"
-theme[upload_mid]="#BDE880"
-theme[upload_end]="#548D58"
+# Upload graph colors (Green -> Teal -> Yellow)
+theme[upload_start]="#45A86F"
+theme[upload_mid]="#56B997"
+theme[upload_end]="#D8C638"
 
 # Process box color gradient for threads, mem and cpu usage
-theme[process_start]="#BDE880"
-theme[process_mid]="#548D58"
-theme[process_end]="#DA9A4E"
+theme[process_start]="#56B997"
+theme[process_mid]="#D8C638"
+theme[process_end]="#D47A22"
 
 # Graph gradient colors (spectrum shades from background to foreground)
-theme[gradient_color_0]="#000000"
-theme[gradient_color_1]="#1A1A1A"
-theme[gradient_color_2]="#686163"
-theme[gradient_color_3]="#686163"
-theme[gradient_color_4]="#686163"
-theme[gradient_color_5]="#FDDA00"
-theme[gradient_color_6]="#FFF86C"
-theme[gradient_color_7]="#F6F6EA"
+theme[gradient_color_0]="#0A0C0A"
+theme[gradient_color_1]="#151A16"
+theme[gradient_color_2]="#24372E"
+theme[gradient_color_3]="#536059"
+theme[gradient_color_4]="#7A8278"
+theme[gradient_color_5]="#C9C3B2"
+theme[gradient_color_6]="#E0DCCB"
+theme[gradient_color_7]="#FBFBF3"

@@ -1,0 +1,36 @@
+system: "base24"
+name: "Weyland-Yutani"
+slug: "weyland-yutani"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- corporate hardware / industrial warning ramp ---
+  base00: "#000000" # Corporate Black - default background
+  base01: "#1A1A1A" # Machine Housing - lighter background
+  base02: "#686163" # Ashen Alloy     - selection background
+  base03: "#686163" # Security Gray   - comments / muted text
+  base04: "#686163" # Muted Steel     - dark foreground
+  base05: "#FDDA00" # Hazard Yellow   - default foreground
+  base06: "#FFF86C" # Warning Light   - light foreground
+  base07: "#F6F6EA" # Lab White       - brightest foreground
+
+  # --- bio-weapons division accents ---
+  base08: "#C84F3D" # Alarm Red       - red / error
+  base09: "#C8A350" # Cargo Ochre     - orange / warning
+  base0A: "#ADD341" # Xeno Chartreuse - yellow
+  base0B: "#49C580" # Life Support    - green
+  base0C: "#BDE880" # Bio Scanner     - cyan
+  base0D: "#548D58" # Corporate Green - blue
+  base0E: "#DA9A4E" # Amber Terminal  - purple
+  base0F: "#AC8F4F" # Aged Brass      - brown / special
+
+  # --- base24 extension ---
+  base10: "#000000" # Deep Space      - darker background
+  base11: "#000000" # Airlock Void    - darkest background
+  base12: "#E66A55" # Breach Alarm    - bright red
+  base13: "#C6EE5F" # Hazard Glow     - bright orange / yellow
+  base14: "#66DF99" # Specimen Live   - bright green
+  base15: "#CEFF7F" # Motion Tracker  - bright cyan
+  base16: "#5EA664" # Weyland Green   - bright blue
+  base17: "#FDAB42" # Reactor Amber   - bright purple

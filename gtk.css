@@ -4,26 +4,27 @@
  */
 
 /* Dynamic color palette from Aether */
-@define-color background #000000;
-@define-color foreground #FDDA00;
-@define-color accent #548D58;
+@define-color background #0A0C0A;
+@define-color foreground #C9C3B2;
+@define-color accent #D8C638;
+@define-color selection #24372E;
 
-@define-color black #000000;
-@define-color red #C84F3D;
-@define-color green #49C580;
-@define-color yellow #ADD341;
-@define-color blue #548D58;
-@define-color magenta #DA9A4E;
-@define-color cyan #BDE880;
-@define-color white #FDDA00;
-@define-color bright_black #686163;
-@define-color bright_red #E66A55;
-@define-color bright_green #66DF99;
-@define-color bright_yellow #C6EE5F;
-@define-color bright_blue #5EA664;
-@define-color bright_magenta #FDAB42;
-@define-color bright_cyan #CEFF7F;
-@define-color bright_white #F6F6EA;
+@define-color black #0A0C0A;
+@define-color red #B95424;
+@define-color green #45A86F;
+@define-color yellow #D8C638;
+@define-color blue #33806A;
+@define-color magenta #A89013;
+@define-color cyan #56B997;
+@define-color white #C9C3B2;
+@define-color bright_black #536059;
+@define-color bright_red #E86F32;
+@define-color bright_green #64CC91;
+@define-color bright_yellow #F8D007;
+@define-color bright_blue #4CB594;
+@define-color bright_magenta #D79B29;
+@define-color bright_cyan #70D9B0;
+@define-color bright_white #FBFBF3;
 
 /* Adwaita Color Overrides */
 @define-color accent_bg_color @accent;
@@ -73,8 +74,8 @@
 @define-color theme_text_color @foreground;
 @define-color theme_bg_color @background;
 @define-color theme_base_color @black;
-@define-color theme_selected_bg_color @accent;
-@define-color theme_selected_fg_color @background;
+@define-color theme_selected_bg_color @selection;
+@define-color theme_selected_fg_color @bright_white;
 @define-color insensitive_bg_color @background;
 @define-color insensitive_fg_color @bright_black;
 @define-color insensitive_base_color @black;
@@ -82,8 +83,8 @@
 @define-color theme_unfocused_text_color @foreground;
 @define-color theme_unfocused_bg_color @background;
 @define-color theme_unfocused_base_color @black;
-@define-color theme_unfocused_selected_bg_color @accent;
-@define-color theme_unfocused_selected_fg_color @background;
+@define-color theme_unfocused_selected_bg_color @selection;
+@define-color theme_unfocused_selected_fg_color @bright_white;
 @define-color unfocused_insensitive_color @bright_black;
 @define-color unfocused_borders alpha(@foreground, 0.1);
 @define-color warning_color @yellow;

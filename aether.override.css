@@ -1,25 +1,26 @@
 /* Weyland-Yutani Aether/GTK override */
 
-@define-color background #000000;
-@define-color foreground #FDDA00;
-@define-color accent #548D58;
+@define-color background #0A0C0A;
+@define-color foreground #C9C3B2;
+@define-color accent #D8C638;
+@define-color selection #24372E;
 
-@define-color black #000000;
-@define-color red #C84F3D;
-@define-color green #49C580;
-@define-color yellow #ADD341;
-@define-color blue #548D58;
-@define-color magenta #DA9A4E;
-@define-color cyan #BDE880;
-@define-color white #FDDA00;
-@define-color bright_black #686163;
-@define-color bright_red #E66A55;
-@define-color bright_green #66DF99;
-@define-color bright_yellow #C6EE5F;
-@define-color bright_blue #5EA664;
-@define-color bright_magenta #FDAB42;
-@define-color bright_cyan #CEFF7F;
-@define-color bright_white #F6F6EA;
+@define-color black #0A0C0A;
+@define-color red #B95424;
+@define-color green #45A86F;
+@define-color yellow #D8C638;
+@define-color blue #33806A;
+@define-color magenta #A89013;
+@define-color cyan #56B997;
+@define-color white #C9C3B2;
+@define-color bright_black #536059;
+@define-color bright_red #E86F32;
+@define-color bright_green #64CC91;
+@define-color bright_yellow #F8D007;
+@define-color bright_blue #4CB594;
+@define-color bright_magenta #D79B29;
+@define-color bright_cyan #70D9B0;
+@define-color bright_white #FBFBF3;
 
 @define-color accent_bg_color @accent;
 @define-color accent_fg_color @black;
@@ -52,16 +53,16 @@
 @define-color theme_fg_color @foreground;
 @define-color theme_base_color @black;
 @define-color theme_text_color @foreground;
-@define-color theme_selected_bg_color @accent;
-@define-color theme_selected_fg_color @black;
+@define-color theme_selected_bg_color @selection;
+@define-color theme_selected_fg_color @bright_white;
 @define-color insensitive_bg_color alpha(@background, 0.6);
 @define-color insensitive_fg_color @bright_black;
 @define-color borders alpha(@accent, 0.26);
 
 @define-color link_color @blue;
 @define-color link_visited_color @magenta;
-@define-color selection_bg_color @accent;
-@define-color selection_fg_color @black;
+@define-color selection_bg_color @selection;
+@define-color selection_fg_color @bright_white;
 @define-color placeholder_text_color alpha(@foreground, 0.55);
 @define-color dim_label_color alpha(@foreground, 0.62);
 

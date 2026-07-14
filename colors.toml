@@ -1,65 +1,72 @@
-# Weyland-Yutani: black corporate hardware, hazard yellow, and terminal green.
+# Weyland-Yutani Systems: smoked machinery, aged terminal bone, hazard yellow,
+# phosphor teal, and burnt-orange fault states.
 # Semantic roles are the source of truth; color0-color15 mirror them for
 # compatibility with older Omarchy integrations.
 mode = "dark"
 
-accent = "#548D58"
-hyprland_active_border = "rgba(548d58ee) rgba(5ea664ee) 90deg"
-hyprland_inactive_border = "rgba(68616388)"
+accent = "#D8C638"
+hyprland_active_border = "rgba(d8c638ee) rgba(56b997ee) 90deg"
+hyprland_inactive_border = "rgba(53605988)"
 
-bg = "#000000"
-dark_bg = "#000000"
-darker_bg = "#000000"
-lighter_bg = "#1A1A1A"
-selection = "#686163"
-muted = "#686163"
-dark_fg = "#686163"
-fg = "#FDDA00"
-light_fg = "#FFF86C"
-bright_fg = "#F6F6EA"
+bg = "#0A0C0A"
+dark_bg = "#080C09"
+darker_bg = "#050806"
+lighter_bg = "#151A16"
+selection = "#24372E"
+muted = "#536059"
+dark_fg = "#7A8278"
+fg = "#C9C3B2"
+light_fg = "#E0DCCB"
+bright_fg = "#FBFBF3"
 
-# Semantic states stay inside the theme's original industrial lane.
-red = "#C84F3D"       # error / destructive / fault
-green = "#49C580"     # success / live / connected
-yellow = "#ADD341"    # warning / caution: neon green-yellow blend
-error = "#C84F3D"
-success = "#49C580"
-warning = "#ADD341"
-blue = "#548D58"      # functions / info / corporate green
-magenta = "#DA9A4E"   # alternate warm accent
-cyan = "#BDE880"      # hints / telemetry
-orange = "#C8A350"    # changed / pending
-brown = "#AC8F4F"
+# Semantic states use the theme's own industrial hues rather than a generic
+# red/green/blue spread.
+red = "#B95424"       # error / destructive / fault
+green = "#45A86F"     # success / live / connected
+yellow = "#D8C638"    # warning / caution / search
+blue = "#33806A"      # functions / links / information
+magenta = "#A89013"   # keywords / control / command
+cyan = "#56B997"      # telemetry / hints / support
+orange = "#D47A22"    # action / changed / pending
+brown = "#A75F29"     # deprecated / embedded / special
 
-bright_red = "#E66A55"
-bright_green = "#66DF99"
-bright_yellow = "#C6EE5F"
-bright_blue = "#5EA664"
-bright_magenta = "#FDAB42"
-bright_cyan = "#CEFF7F"
+error = "#B95424"
+success = "#45A86F"
+warning = "#D8C638"
+info = "#56B997"
+action = "#D47A22"
+link = "#33806A"
+
+bright_red = "#E86F32"
+bright_green = "#64CC91"
+bright_yellow = "#F8D007"
+bright_blue = "#4CB594"
+bright_magenta = "#D79B29"
+bright_cyan = "#70D9B0"
+
+# Explicit UI decisions.
+background = "#0A0C0A"
+foreground = "#C9C3B2"
+cursor = "#F8D007"
+selection_foreground = "#FBFBF3"
+selection_background = "#24372E"
+active_border_color = "#D8C638"
+active_tab_background = "#24372E"
 
 # Legacy aliases used by older templates and third-party hooks.
-background = "#000000"
-foreground = "#FDDA00"
-cursor = "#FDDA00"
-selection_foreground = "#000000"
-selection_background = "#548D58"
-active_border_color = "#5EA664"
-active_tab_background = "#548D58"
-
-color0 = "#000000"
-color1 = "#C84F3D"
-color2 = "#49C580"
-color3 = "#ADD341"
-color4 = "#548D58"
-color5 = "#DA9A4E"
-color6 = "#BDE880"
-color7 = "#FDDA00"
-color8 = "#686163"
-color9 = "#E66A55"
-color10 = "#66DF99"
-color11 = "#C6EE5F"
-color12 = "#5EA664"
-color13 = "#FDAB42"
-color14 = "#CEFF7F"
-color15 = "#F6F6EA"
+color0 = "#0A0C0A"
+color1 = "#B95424"
+color2 = "#45A86F"
+color3 = "#D8C638"
+color4 = "#33806A"
+color5 = "#A89013"
+color6 = "#56B997"
+color7 = "#C9C3B2"
+color8 = "#536059"
+color9 = "#E86F32"
+color10 = "#64CC91"
+color11 = "#F8D007"
+color12 = "#4CB594"
+color13 = "#D79B29"
+color14 = "#70D9B0"
+color15 = "#FBFBF3"
