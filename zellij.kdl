@@ -1,15 +1,120 @@
 themes {
-    current {
-        fg "#C9C3B2"
-        bg "#0A0C0A"
-        black "#0A0C0A"
-        red "#B95424"
-        green "#45A86F"
-        yellow "#D8C638"
-        blue "#33806A"
-        magenta "#A89013"
-        cyan "#56B997"
-        white "#FBFBF3"
-        orange "#D47A22"
+    thpm-current {
+        text_unselected {
+            base 251 251 243
+            background 5 8 6
+            emphasis_0 212 122 34
+            emphasis_1 86 185 151
+            emphasis_2 69 168 111
+            emphasis_3 168 144 19
+        }
+        text_selected {
+            base 251 251 243
+            background 36 55 46
+            emphasis_0 212 122 34
+            emphasis_1 86 185 151
+            emphasis_2 69 168 111
+            emphasis_3 168 144 19
+        }
+        ribbon_unselected {
+            base 5 8 6
+            background 201 195 178
+            emphasis_0 185 84 36
+            emphasis_1 251 251 243
+            emphasis_2 51 128 106
+            emphasis_3 168 144 19
+        }
+        ribbon_selected {
+            base 5 8 6
+            background 69 168 111
+            emphasis_0 185 84 36
+            emphasis_1 212 122 34
+            emphasis_2 168 144 19
+            emphasis_3 51 128 106
+        }
+        table_title {
+            base 69 168 111
+            background 0
+            emphasis_0 212 122 34
+            emphasis_1 86 185 151
+            emphasis_2 69 168 111
+            emphasis_3 168 144 19
+        }
+        table_cell_unselected {
+            base 251 251 243
+            background 5 8 6
+            emphasis_0 212 122 34
+            emphasis_1 86 185 151
+            emphasis_2 69 168 111
+            emphasis_3 168 144 19
+        }
+        table_cell_selected {
+            base 251 251 243
+            background 36 55 46
+            emphasis_0 212 122 34
+            emphasis_1 86 185 151
+            emphasis_2 69 168 111
+            emphasis_3 168 144 19
+        }
+        list_unselected {
+            base 251 251 243
+            background 5 8 6
+            emphasis_0 212 122 34
+            emphasis_1 86 185 151
+            emphasis_2 69 168 111
+            emphasis_3 168 144 19
+        }
+        list_selected {
+            base 251 251 243
+            background 36 55 46
+            emphasis_0 212 122 34
+            emphasis_1 86 185 151
+            emphasis_2 69 168 111
+            emphasis_3 168 144 19
+        }
+        frame_selected {
+            base 69 168 111
+            background 0
+            emphasis_0 212 122 34
+            emphasis_1 86 185 151
+            emphasis_2 168 144 19
+            emphasis_3 167 95 41
+        }
+        frame_highlight {
+            base 212 122 34
+            background 0
+            emphasis_0 168 144 19
+            emphasis_1 216 198 56
+            emphasis_2 212 122 34
+            emphasis_3 212 122 34
+        }
+        exit_code_success {
+            base 69 168 111
+            background 0
+            emphasis_0 86 185 151
+            emphasis_1 5 8 6
+            emphasis_2 168 144 19
+            emphasis_3 51 128 106
+        }
+        exit_code_error {
+            base 185 84 36
+            background 0
+            emphasis_0 216 198 56
+            emphasis_1 0
+            emphasis_2 0
+            emphasis_3 0
+        }
+        multiplayer_user_colors {
+            player_1 168 144 19
+            player_2 51 128 106
+            player_3 86 185 151
+            player_4 216 198 56
+            player_5 86 185 151
+            player_6 212 122 34
+            player_7 185 84 36
+            player_8 201 195 178
+            player_9 215 155 41
+            player_10 167 95 41
+        }
     }
 }

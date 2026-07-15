@@ -1,42 +1,42 @@
-# Weyland-Yutani shell surfaces: smoked industrial panels, terminal-bone text,
-# hazard-yellow focus, teal telemetry, and burnt-orange fault states.
+# Weyland-Yutani shell surfaces: lifted olive-gray equipment plastic over
+# black-green windows, with aged bone legends and worn hazard markings.
 
 [bar]
-background = "#0A0C0A"
-background-alpha = 0.98
-text = "#C9C3B2"
+background = "#383A33"
+background-alpha = 0.97
+text = "#E0DCCB"
 active = "#D8C638"
 scale-with-font = true
 size-horizontal = 27
 size-vertical = 29
 
 [hyprland]
-active-border = "rgba(d8c638ee) rgba(56b997ee) 90deg"
-active-border-foreground = "rgba(f8d007ee) rgba(70d9b0ee) 90deg"
+active-border = "rgba(a89013dd) rgba(33806add) 90deg"
+active-border-foreground = "rgba(d8c638dd) rgba(56b997dd) 90deg"
 
 [controls]
 normal-color = "#C9C3B2"
-normal-fill-alpha = 0.03
+normal-fill-alpha = 0.04
 normal-border = "#536059"
 normal-border-width = 1
-normal-border-alpha = 0.48
-hover-cursor-color = "#70D9B0"
-hover-cursor-fill-alpha = 0.08
-hover-cursor-border = "#56B997"
+normal-border-alpha = 0.54
+hover-cursor-color = "#E0DCCB"
+hover-cursor-fill-alpha = 0.10
+hover-cursor-border = "#33806A"
 hover-cursor-border-width = 1
-hover-cursor-border-alpha = 0.60
+hover-cursor-border-alpha = 0.72
 focus-color = "#FBFBF3"
-focus-fill-alpha = 0.12
-focus-border = "#D8C638"
+focus-fill-alpha = 0.10
+focus-border = "#A89013"
 focus-border-width = 1
 focus-border-alpha = 0.92
 selected-color = "#FBFBF3"
-selected-fill-alpha = 0.18
-selected-border = "#D8C638"
+selected-fill-alpha = 0.16
+selected-border = "#A89013"
 selected-border-width = 1
 selected-border-alpha = 0.85
-pressed-fill-alpha = 0.24
-selection-fill-alpha = 0.38
+pressed-fill-alpha = 0.20
+selection-fill-alpha = 0.30
 
 [spacing]
 scale = 0.96
@@ -56,33 +56,33 @@ popup-padding = 12
 base-size = 12
 
 [popups]
-background = "#151A16"
+background = "#383A33"
 background-alpha = 0.97
-text = "#C9C3B2"
+text = "#E0DCCB"
 border = "hyprland.active-border"
 border-alpha = 0.90
 border-width = 2
 
 [tooltip]
-background = "#151A16"
+background = "#45473E"
 background-alpha = 0.97
-text = "#E0DCCB"
+text = "#FBFBF3"
 border = "#536059"
-border-alpha = 0.72
+border-alpha = 0.66
 
 [notifications]
-background = "#151A16"
+background = "#383A33"
 background-alpha = 0.97
-text = "#C9C3B2"
+text = "#E0DCCB"
 border = "hyprland.active-border"
 border-alpha = 0.90
 border-width = 2
-countdown = "#D8C638"
+countdown = "#A89013"
 
 [launcher]
-background = "#151A16"
+background = "#383A33"
 background-alpha = 0.96
-text = "#7A8278"
+text = "#C9C3B2"
 border = "hyprland.active-border"
 border-alpha = 0.92
 scrim = "#0A0C0A"
@@ -90,14 +90,14 @@ scrim-alpha = 0.70
 selected-background = "#24372E"
 selected-background-alpha = 0.78
 selected-text = "#FBFBF3"
-selected-border = "#D8C638"
+selected-border = "#A89013"
 selected-border-alpha = 0.95
 selected-border-width = "0 0 0 3"
 
 [menu]
-background = "#151A16"
+background = "#383A33"
 background-alpha = 0.97
-text = "#7A8278"
+text = "#C9C3B2"
 border = "hyprland.active-border"
 border-alpha = 0.90
 scrim = "#0A0C0A"
@@ -105,30 +105,30 @@ scrim-alpha = 0.64
 selected-background = "#24372E"
 selected-background-alpha = 0.72
 selected-text = "#FBFBF3"
-selected-border = "#D8C638"
+selected-border = "#A89013"
 selected-border-alpha = 0.92
 selected-border-width = "0 0 0 3"
 
 [polkit]
-background = "#151A16"
+background = "#383A33"
 background-alpha = 0.98
-text = "#C9C3B2"
+text = "#E0DCCB"
 text-error = "#E86F32"
 border = "hyprland.active-border"
 border-error = "#B95424"
 border-alpha = 0.92
 scrim = "#0A0C0A"
 scrim-alpha = 0.72
-accent = "#D8C638"
+accent = "#A89013"
 
 [lock]
-background = "#151A16"
-background-alpha = 0.88
-text = "#C9C3B2"
-placeholder = "#7A8278"
+background = "#383A33"
+background-alpha = 0.92
+text = "#E0DCCB"
+placeholder = "#AFAE9E"
 text-error = "#E86F32"
 border = "#536059"
-border-active = "#D8C638"
+border-active = "#A89013"
 border-error = "#B95424"
 border-alpha = 0.94
 selection = "#24372E"
@@ -138,7 +138,7 @@ selection-alpha = 0.48
 scrim = "#0A0C0A"
 scrim-alpha = 0.72
 text = "#C9C3B2"
-selected-border = "#D8C638"
+selected-border = "#A89013"
 selected-border-alpha = 1.0
 unselected-border = "#536059"
 unselected-border-alpha = 0.58
