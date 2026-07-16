@@ -93,10 +93,10 @@ hl.config({
 		-- centered green phosphor bleed, like screen light on a dark console.
 		shadow = {
 			enabled = true,
-			range = 16,
-			render_power = 3,
+			range = 18,
+			render_power = 6,
 			offset = "0 0",
-			color = "rgba(" .. phosphor .. "44)",
+			color = "rgba(" .. phosphor .. "38)",
 			color_inactive = "rgba(" .. void .. "66)",
 		},
 	},
