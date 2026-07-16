@@ -53,7 +53,7 @@
 @define-color popover_fg_color @foreground;
 
 @define-color destructive_bg_color @red;
-@define-color destructive_fg_color @background;
+@define-color destructive_fg_color @bright_white;
 
 @define-color success_bg_color @green;
 @define-color success_fg_color @background;

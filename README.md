@@ -1,0 +1,38 @@
+# Omarchy Weyland-Yutani Theme
+
+A dark industrial Omarchy theme built from smoked machinery, aged terminal bone, hazard yellow, phosphor telemetry, and burnt-orange fault states. Its hard geometry and dense equipment surfaces take their cues from corporate shipboard systems rather than modern glass UI.
+
+## Preview
+
+![Weyland-Yutani theme preview](preview.png)
+
+## What's Included
+
+- A Hyprland 0.55+ Lua treatment with square equipment geometry, mechanical motion, phosphor shadow, and animated telemetry borders
+- Coordinated Omarchy shell, GTK, launcher, notification, lock-screen, terminal, and editor surfaces
+- Standalone Base24, Zed, VS Code, Helix, Neovim, Obsidian, and Pi palette coverage
+- Seven matching corporate, terminal, and hazard-display wallpapers
+
+## Wallpapers
+
+<table>
+  <tr>
+    <td><img src="backgrounds/01-special-services.png" width="220" alt="Weyland-Yutani Special Services insignia"></td>
+    <td><img src="backgrounds/02-asset-tag.png" width="220" alt="Weyland-Yutani corporate asset tag"></td>
+    <td><img src="backgrounds/03-better-worlds.jpg" width="220" alt="Building Better Worlds corporate mark"></td>
+  </tr>
+  <tr>
+    <td><img src="backgrounds/04-synthetic-network.png" width="220" alt="Weyland-Yutani synthetic network"></td>
+    <td><img src="backgrounds/05-frontier-expansion.jpg" width="220" alt="Weyland-Yutani frontier expansion graphic"></td>
+    <td><img src="backgrounds/06-mother-terminal.jpg" width="220" alt="Retro-futurist MU-TH-UR terminal"></td>
+  </tr>
+  <tr>
+    <td><img src="backgrounds/07-xenomorph-warning.png" width="220" alt="Weyland-Yutani xenomorph warning placard"></td>
+  </tr>
+</table>
+
+## Attribution
+
+- Visual direction inspired by the Weyland-Yutani corporate systems and industrial interfaces of the *Alien* series.
+- `backgrounds/06-mother-terminal.jpg`: artwork by [Miroslav Baev](https://www.artstation.com/marshall95), credited in the image.
+- Original source links for the remaining wallpaper artwork were not preserved in the repository history.

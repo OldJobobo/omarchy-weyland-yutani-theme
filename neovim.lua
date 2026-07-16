@@ -15,7 +15,7 @@ return {
         dark_fg = "#7A8278",
         light_fg = "#E0DCCB",
         bright_fg = "#FBFBF3",
-        muted = "#536059",
+        muted = "#59665E",
 
         red = "#B95424",
         yellow = "#D8C638",

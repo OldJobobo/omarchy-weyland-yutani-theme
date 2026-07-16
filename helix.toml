@@ -16,7 +16,7 @@
 "string" = "color2"
 "string.regexp" = "color5"
 "string.special" = "color4"
-"comment" = { fg = "color8", modifiers = ["italic"] }
+"comment" = { fg = "muted_text", modifiers = ["italic"] }
 "variable" = "foreground"
 "variable.parameter" = { fg = "color5", modifiers = ["italic"] }
 "variable.builtin" = "color1"
@@ -130,3 +130,4 @@ color5 = "#A89013"
 color6 = "#56B997"
 color7 = "#C9C3B2"
 color8 = "#536059"
+muted_text = "#59665E"

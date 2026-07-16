@@ -5,32 +5,32 @@ author: "OldJobobo"
 variant: "dark"
 
 palette:
-  # --- corporate hardware / industrial warning ramp ---
-  base00: "#000000" # Corporate Black - default background
-  base01: "#1A1A1A" # Machine Housing - lighter background
-  base02: "#686163" # Ashen Alloy     - selection background
-  base03: "#686163" # Security Gray   - comments / muted text
-  base04: "#686163" # Muted Steel     - dark foreground
-  base05: "#FDDA00" # Hazard Yellow   - default foreground
-  base06: "#FFF86C" # Warning Light   - light foreground
-  base07: "#F6F6EA" # Lab White       - brightest foreground
+  # --- smoked machinery / aged terminal ramp ---
+  base00: "#0A0C0A" # Flight Recorder - default background
+  base01: "#151A16" # Console Well    - lighter background
+  base02: "#24372E" # CRT Glass       - selection background
+  base03: "#536059" # Chassis Shadow  - comments / muted text
+  base04: "#7A8278" # Alloy Label     - dark foreground
+  base05: "#C9C3B2" # Terminal Bone   - default foreground
+  base06: "#E0DCCB" # Lab Plastic     - light foreground
+  base07: "#FBFBF3" # Specimen White  - brightest foreground
 
-  # --- bio-weapons division accents ---
-  base08: "#C84F3D" # Alarm Red       - red / error
-  base09: "#C8A350" # Cargo Ochre     - orange / warning
-  base0A: "#ADD341" # Xeno Chartreuse - yellow
-  base0B: "#49C580" # Life Support    - green
-  base0C: "#BDE880" # Bio Scanner     - cyan
-  base0D: "#548D58" # Corporate Green - blue
-  base0E: "#DA9A4E" # Amber Terminal  - purple
-  base0F: "#AC8F4F" # Aged Brass      - brown / special
+  # --- hazard console / phosphor telemetry accents ---
+  base08: "#B95424" # Fault Orange  - red / error
+  base09: "#D47A22" # Function Key  - orange / warning
+  base0A: "#D8C638" # Hazard Stripe - yellow
+  base0B: "#45A86F" # Life Signal   - green
+  base0C: "#56B997" # Tracker Sweep - cyan
+  base0D: "#33806A" # Data Phosphor - blue
+  base0E: "#A89013" # Command Ochre - purple
+  base0F: "#A75F29" # Oxide Seal    - brown / special
 
   # --- base24 extension ---
-  base10: "#000000" # Deep Space      - darker background
-  base11: "#000000" # Airlock Void    - darkest background
-  base12: "#E66A55" # Breach Alarm    - bright red
-  base13: "#C6EE5F" # Hazard Glow     - bright orange / yellow
-  base14: "#66DF99" # Specimen Live   - bright green
-  base15: "#CEFF7F" # Motion Tracker  - bright cyan
-  base16: "#5EA664" # Weyland Green   - bright blue
-  base17: "#FDAB42" # Reactor Amber   - bright purple
+  base10: "#080C09" # Machine Black - darker background
+  base11: "#050806" # Nostromo Void - darkest background
+  base12: "#E86F32" # Breach Flare  - bright red
+  base13: "#F8D007" # Beacon Yellow - bright orange / yellow
+  base14: "#64CC91" # Vital Readout - bright green
+  base15: "#70D9B0" # Scanner Bloom - bright cyan
+  base16: "#4CB594" # Link Teal     - bright blue
+  base17: "#D79B29" # Keycap Amber  - bright purple

@@ -17,7 +17,7 @@ theme[selected_bg]="#24372E"
 theme[selected_fg]="#FBFBF3"
 
 # Color of inactive/disabled text
-theme[inactive_fg]="#536059"
+theme[inactive_fg]="#59665E"
 
 # Color of text appearing on top of graphs, i.e uptime and current network graph scaling
 theme[graph_text]="#E0DCCB"

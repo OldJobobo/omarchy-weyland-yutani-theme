@@ -38,8 +38,8 @@
         "regexp": "#70D9B0",
         "operator": "#4CB594",
         "keyword": "#D79B29",
-        "comment": {"foreground": "#536059", "fontStyle": "italic"},
-        "comment.documentation": {"foreground": "#536059", "fontStyle": "italic"}
+        "comment": {"foreground": "#59665E", "fontStyle": "italic"},
+        "comment.documentation": {"foreground": "#59665E", "fontStyle": "italic"}
     },
     "colors": {
         "foreground": "#C9C3B2",
@@ -759,7 +759,7 @@
             "scope": ["comment", "punctuation.definition.comment"],
             "settings": {
                 "fontStyle": "italic",
-                "foreground": "#536059"
+                "foreground": "#59665E"
             }
         },
         {
