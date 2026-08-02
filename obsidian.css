@@ -12,7 +12,7 @@
   --text-selection: #24372E;
 
   /* Border color */
-  --background-modifier-border: #536059;
+  --background-modifier-border: #748077;
 
   /* Semantic heading colors */
   --text-title-h1: #D8C638;
@@ -20,7 +20,7 @@
   --text-title-h3: #D47A22;
   --text-title-h4: #45A86F;
   --text-title-h5: #A89013;
-  --text-title-h6: #7A8278;
+  --text-title-h6: #8B9288;
 
   /* Links and accents */
   --text-link: #56B997;
@@ -37,8 +37,8 @@
   --code-normal: #56B997;
 
   /* Errors and success */
-  --text-error: #B95424;
-  --text-error-hover: #B95424;
+  --text-error: #C45E2B;
+  --text-error-hover: #C45E2B;
   --text-success: #45A86F;
 
   /* Tags */
@@ -46,7 +46,7 @@
   --tag-background: #24372E;
 
   /* Graph */
-  --graph-line: #536059;
+  --graph-line: #748077;
   --graph-node: #56B997;
   --graph-node-focused: #D8C638;
   --graph-node-tag: #56B997;
@@ -70,9 +70,9 @@
 .cm-s-obsidian span.cm-keyword { color: #A89013; }
 .cm-s-obsidian span.cm-string { color: #45A86F; }
 .cm-s-obsidian span.cm-number { color: #D47A22; }
-.cm-s-obsidian span.cm-comment { color: #59665E; }
-.cm-s-obsidian span.cm-operator { color: #33806A; }
-.cm-s-obsidian span.cm-def { color: #33806A; }
+.cm-s-obsidian span.cm-comment { color: #7D877E; }
+.cm-s-obsidian span.cm-operator { color: #3D8C75; }
+.cm-s-obsidian span.cm-def { color: #3D8C75; }
 
 /* Links */
 .markdown-rendered a {
@@ -81,7 +81,7 @@
 
 /* Blockquotes */
 .markdown-rendered blockquote {
-  border-left-color: #33806A;
+  border-left-color: #3D8C75;
 }
 
 /* Active elements */

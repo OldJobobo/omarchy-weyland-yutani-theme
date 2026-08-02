@@ -1,5 +1,5 @@
 [window]
-opacity = 0.92
+opacity = 0.85
 
 [colors.primary]
 background = "#0A0C0A"
@@ -31,16 +31,16 @@ background = "#24372E"
 
 [colors.normal]
 black = "#0A0C0A"
-red = "#B95424"
+red = "#C45E2B"
 green = "#45A86F"
 yellow = "#D8C638"
-blue = "#33806A"
+blue = "#3D8C75"
 magenta = "#A89013"
 cyan = "#56B997"
 white = "#C9C3B2"
 
 [colors.bright]
-black = "#536059"
+black = "#748077"
 red = "#E86F32"
 green = "#64CC91"
 yellow = "#F8D007"

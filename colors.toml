@@ -6,37 +6,37 @@ mode = "dark"
 
 accent = "#D8C638"
 hyprland_active_border = "rgba(d8c638ee) rgba(56b997ee) 90deg"
-hyprland_inactive_border = "rgba(53605988)"
+hyprland_inactive_border = "rgba(74807788)"
 
 bg = "#0A0C0A"
 dark_bg = "#080C09"
 darker_bg = "#050806"
 lighter_bg = "#151A16"
 selection = "#24372E"
-muted = "#536059"
-muted_text = "#59665E"
-dark_fg = "#7A8278"
+muted = "#748077"
+muted_text = "#7D877E"
+dark_fg = "#8B9288"
 fg = "#C9C3B2"
 light_fg = "#E0DCCB"
 bright_fg = "#FBFBF3"
 
 # Semantic states use the theme's own industrial hues rather than a generic
 # red/green/blue spread.
-red = "#B95424"       # error / destructive / fault
+red = "#C45E2B"       # error / destructive / fault
 green = "#45A86F"     # success / live / connected
 yellow = "#D8C638"    # warning / caution / search
-blue = "#33806A"      # functions / links / information
+blue = "#3D8C75"      # functions / links / information
 magenta = "#A89013"   # keywords / control / command
 cyan = "#56B997"      # telemetry / hints / support
 orange = "#D47A22"    # action / changed / pending
 brown = "#A75F29"     # deprecated / embedded / special
 
-error = "#B95424"
+error = "#C45E2B"
 success = "#45A86F"
 warning = "#D8C638"
 info = "#56B997"
 action = "#D47A22"
-link = "#33806A"
+link = "#3D8C75"
 
 bright_red = "#E86F32"
 bright_green = "#64CC91"
@@ -56,14 +56,14 @@ active_tab_background = "#24372E"
 
 # Legacy aliases used by older templates and third-party hooks.
 color0 = "#0A0C0A"
-color1 = "#B95424"
+color1 = "#C45E2B"
 color2 = "#45A86F"
 color3 = "#D8C638"
-color4 = "#33806A"
+color4 = "#3D8C75"
 color5 = "#A89013"
 color6 = "#56B997"
 color7 = "#C9C3B2"
-color8 = "#536059"
+color8 = "#748077"
 color9 = "#E86F32"
 color10 = "#64CC91"
 color11 = "#F8D007"

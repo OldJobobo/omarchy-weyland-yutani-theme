@@ -6,6 +6,17 @@ A dark industrial Omarchy theme built from smoked machinery, aged terminal bone,
 
 ![Weyland-Yutani theme preview](preview.png)
 
+## Install
+
+From a local checkout, link the theme into Omarchy and apply it:
+
+```bash
+ln -s "$(pwd)" ~/.config/omarchy/themes/weyland-yutani
+omarchy theme set weyland-yutani
+```
+
+The link command can be skipped when that theme path already exists.
+
 ## What's Included
 
 - A Hyprland 0.55+ Lua treatment with square equipment geometry, mechanical motion, phosphor shadow, and animated telemetry borders

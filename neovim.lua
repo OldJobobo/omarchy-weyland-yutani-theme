@@ -12,17 +12,17 @@ return {
         lighter_bg = "#151A16",
 
         fg = "#C9C3B2",
-        dark_fg = "#7A8278",
+        dark_fg = "#8B9288",
         light_fg = "#E0DCCB",
         bright_fg = "#FBFBF3",
-        muted = "#59665E",
+        muted = "#7D877E",
 
-        red = "#B95424",
+        red = "#C45E2B",
         yellow = "#D8C638",
         orange = "#D47A22",
         green = "#45A86F",
         cyan = "#56B997",
-        blue = "#33806A",
+        blue = "#3D8C75",
         magenta = "#A89013",
         -- Aether keys Keyword off purple, and only newer aether.nvim builds
         -- alias magenta->purple. Set purple explicitly so keywords never

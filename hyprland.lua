@@ -8,7 +8,7 @@
 local data_teal = "56b997" -- telemetry / information / links
 local phosphor = "45a86f" -- live CRT phosphor (success/live)
 local hazard = "d8c638" -- focus / warning / sealed systems
-local ash = "536059" -- unpowered chassis grey
+local ash = "748077" -- unpowered chassis grey
 local panel = "151a16" -- lighter_bg: console panel plastic
 local void = "0a0c0a" -- bg
 

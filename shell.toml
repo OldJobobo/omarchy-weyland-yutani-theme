@@ -11,28 +11,28 @@ size-horizontal = 27
 size-vertical = 29
 
 [hyprland]
-active-border = "rgba(a89013dd) rgba(33806add) 90deg"
-active-border-foreground = "rgba(d8c638dd) rgba(56b997dd) 90deg"
+active-border = "rgba(d8c638dd) rgba(56b997dd) 90deg"
+active-border-foreground = "rgba(f8d007ee) rgba(70d9b0ee) 90deg"
 
 [controls]
 normal-color = "#C9C3B2"
 normal-fill-alpha = 0.04
-normal-border = "#536059"
+normal-border = "#748077"
 normal-border-width = 1
 normal-border-alpha = 0.54
 hover-cursor-color = "#E0DCCB"
 hover-cursor-fill-alpha = 0.10
-hover-cursor-border = "#33806A"
+hover-cursor-border = "#3D8C75"
 hover-cursor-border-width = 1
 hover-cursor-border-alpha = 0.72
 focus-color = "#FBFBF3"
 focus-fill-alpha = 0.10
-focus-border = "#A89013"
+focus-border = "#D8C638"
 focus-border-width = 1
 focus-border-alpha = 0.92
 selected-color = "#FBFBF3"
 selected-fill-alpha = 0.16
-selected-border = "#A89013"
+selected-border = "#D8C638"
 selected-border-width = 1
 selected-border-alpha = 0.85
 pressed-fill-alpha = 0.20
@@ -67,7 +67,7 @@ border-width = 2
 background = "#45473E"
 background-alpha = 0.97
 text = "#FBFBF3"
-border = "#536059"
+border = "#748077"
 border-alpha = 0.66
 
 [notifications]
@@ -77,7 +77,7 @@ text = "#E0DCCB"
 border = "hyprland.active-border"
 border-alpha = 0.90
 border-width = 2
-countdown = "#A89013"
+countdown = "#D8C638"
 
 [launcher]
 background = "#383A33"
@@ -90,7 +90,7 @@ scrim-alpha = 0.70
 selected-background = "#24372E"
 selected-background-alpha = 0.78
 selected-text = "#FBFBF3"
-selected-border = "#A89013"
+selected-border = "#D8C638"
 selected-border-alpha = 0.95
 selected-border-width = "0 0 0 3"
 
@@ -105,7 +105,7 @@ scrim-alpha = 0.64
 selected-background = "#24372E"
 selected-background-alpha = 0.72
 selected-text = "#FBFBF3"
-selected-border = "#A89013"
+selected-border = "#D8C638"
 selected-border-alpha = 0.92
 selected-border-width = "0 0 0 3"
 
@@ -115,11 +115,11 @@ background-alpha = 0.98
 text = "#E0DCCB"
 text-error = "#E86F32"
 border = "hyprland.active-border"
-border-error = "#B95424"
+border-error = "#C45E2B"
 border-alpha = 0.92
 scrim = "#0A0C0A"
 scrim-alpha = 0.72
-accent = "#A89013"
+accent = "#D8C638"
 
 [lock]
 background = "#383A33"
@@ -127,9 +127,9 @@ background-alpha = 0.92
 text = "#E0DCCB"
 placeholder = "#AFAE9E"
 text-error = "#E86F32"
-border = "#536059"
-border-active = "#A89013"
-border-error = "#B95424"
+border = "#748077"
+border-active = "#D8C638"
+border-error = "#C45E2B"
 border-alpha = 0.94
 selection = "#24372E"
 selection-alpha = 0.48
@@ -138,7 +138,7 @@ selection-alpha = 0.48
 scrim = "#0A0C0A"
 scrim-alpha = 0.72
 text = "#C9C3B2"
-selected-border = "#A89013"
+selected-border = "#D8C638"
 selected-border-alpha = 1.0
-unselected-border = "#536059"
+unselected-border = "#748077"
 unselected-border-alpha = 0.58

@@ -9,19 +9,19 @@ palette:
   base00: "#0A0C0A" # Flight Recorder - default background
   base01: "#151A16" # Console Well    - lighter background
   base02: "#24372E" # CRT Glass       - selection background
-  base03: "#536059" # Chassis Shadow  - comments / muted text
-  base04: "#7A8278" # Alloy Label     - dark foreground
+  base03: "#748077" # Chassis Shadow  - comments / muted text
+  base04: "#8B9288" # Alloy Label     - dark foreground
   base05: "#C9C3B2" # Terminal Bone   - default foreground
   base06: "#E0DCCB" # Lab Plastic     - light foreground
   base07: "#FBFBF3" # Specimen White  - brightest foreground
 
   # --- hazard console / phosphor telemetry accents ---
-  base08: "#B95424" # Fault Orange  - red / error
+  base08: "#C45E2B" # Fault Orange  - red / error
   base09: "#D47A22" # Function Key  - orange / warning
   base0A: "#D8C638" # Hazard Stripe - yellow
   base0B: "#45A86F" # Life Signal   - green
   base0C: "#56B997" # Tracker Sweep - cyan
-  base0D: "#33806A" # Data Phosphor - blue
+  base0D: "#3D8C75" # Data Phosphor - blue
   base0E: "#A89013" # Command Ochre - purple
   base0F: "#A75F29" # Oxide Seal    - brown / special
 

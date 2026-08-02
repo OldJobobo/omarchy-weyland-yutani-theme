@@ -17,7 +17,7 @@ theme[selected_bg]="#24372E"
 theme[selected_fg]="#FBFBF3"
 
 # Color of inactive/disabled text
-theme[inactive_fg]="#59665E"
+theme[inactive_fg]="#7D877E"
 
 # Color of text appearing on top of graphs, i.e uptime and current network graph scaling
 theme[graph_text]="#E0DCCB"
@@ -35,7 +35,7 @@ theme[net_box]="#56B997"
 theme[proc_box]="#D8C638"
 
 # Box divider line and small boxes line color
-theme[div_line]="#536059"
+theme[div_line]="#748077"
 
 # Temperature graph color (Green -> Yellow -> Red)
 theme[temp_start]="#45A86F"
@@ -53,7 +53,7 @@ theme[free_mid]="#56B997"
 theme[free_end]="#70D9B0"
 
 # Mem/Disk cached meter
-theme[cached_start]="#33806A"
+theme[cached_start]="#3D8C75"
 theme[cached_mid]="#56B997"
 theme[cached_end]="#A89013"
 
@@ -65,7 +65,7 @@ theme[available_end]="#E86F32"
 # Mem/Disk used meter (Green -> Orange -> Fault)
 theme[used_start]="#45A86F"
 theme[used_mid]="#D47A22"
-theme[used_end]="#B95424"
+theme[used_end]="#C45E2B"
 
 # Download graph colors
 theme[download_start]="#56B997"
@@ -86,8 +86,8 @@ theme[process_end]="#D47A22"
 theme[gradient_color_0]="#0A0C0A"
 theme[gradient_color_1]="#151A16"
 theme[gradient_color_2]="#24372E"
-theme[gradient_color_3]="#536059"
-theme[gradient_color_4]="#7A8278"
+theme[gradient_color_3]="#748077"
+theme[gradient_color_4]="#8B9288"
 theme[gradient_color_5]="#C9C3B2"
 theme[gradient_color_6]="#E0DCCB"
 theme[gradient_color_7]="#FBFBF3"
