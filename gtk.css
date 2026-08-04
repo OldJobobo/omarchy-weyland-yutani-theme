@@ -3,8 +3,10 @@
  * GTK4/Adwaita custom styling with hard corporate geometry
  */
 
-/* Dynamic color palette from Aether */
+/* Weyland-Yutani material palette */
 @define-color background #0A0C0A;
+@define-color surface #151A16;
+@define-color surface_raised #20241F;
 @define-color foreground #C9C3B2;
 @define-color accent #D8C638;
 @define-color selection #24372E;
@@ -26,7 +28,7 @@
 @define-color bright_cyan #70D9B0;
 @define-color bright_white #FBFBF3;
 
-/* Adwaita Color Overrides */
+/* Adwaita color overrides */
 @define-color accent_bg_color @accent;
 @define-color accent_fg_color @background;
 @define-color accent_color @accent;
@@ -34,22 +36,21 @@
 @define-color window_bg_color @background;
 @define-color window_fg_color @foreground;
 
-/* Sidebar background and content */
 @define-color view_bg_color @black;
 @define-color view_fg_color @foreground;
-@define-color sidebar_bg_color @black;
+@define-color sidebar_bg_color @surface;
 @define-color sidebar_fg_color @foreground;
-@define-color sidebar_backdrop_color @black;
-@define-color sidebar_shade_color @black;
+@define-color sidebar_backdrop_color @background;
+@define-color sidebar_shade_color alpha(@black, 0.42);
 
-@define-color headerbar_bg_color @background;
+@define-color headerbar_bg_color @surface;
 @define-color headerbar_fg_color @foreground;
-@define-color headerbar_backdrop_color @black;
-@define-color headerbar_shade_color @black;
-@define-color card_bg_color @background;
+@define-color headerbar_backdrop_color @background;
+@define-color headerbar_shade_color alpha(@black, 0.48);
+@define-color card_bg_color @surface;
 @define-color card_fg_color @foreground;
 
-@define-color popover_bg_color @black;
+@define-color popover_bg_color @surface_raised;
 @define-color popover_fg_color @foreground;
 
 @define-color destructive_bg_color @red;
@@ -64,10 +65,10 @@
 @define-color error_bg_color @red;
 @define-color error_fg_color @background;
 
-@define-color dialog_bg_color @background;
+@define-color dialog_bg_color @surface;
 @define-color dialog_fg_color @foreground;
 
-@define-color borders alpha(@foreground, 0.1);
+@define-color borders alpha(@bright_black, 0.42);
 
 /* GTK3 Adwaita Legacy Color Variables */
 @define-color theme_fg_color @foreground;
@@ -117,7 +118,7 @@ messagedialog .secondary-text {
 
 /* Target the buttons in the dialog's action area */
 messagedialog button {
-    background-color: @black;
+    background-color: @surface_raised;
     color: @foreground;
     border: 1px solid @bright_black;
     padding: 10px;
@@ -129,9 +130,9 @@ messagedialog button:hover {
 }
 
 banner revealer widget {
-    background: @bright_black;
+    background: @selection;
     padding: 5px;
-    color: @foreground;
+    color: @bright_white;
 }
 
 /* GtkAlertDialog styling */
@@ -171,8 +172,71 @@ filechooserbutton:drop(active) {
 }
 
 toast {
-    background-color: @black;
+    background-color: @surface_raised;
     color: @foreground;
+}
+
+/* Nautilus equipment-console composition */
+headerbar {
+    background-color: @headerbar_bg_color;
+    border-bottom: 1px solid alpha(@accent, 0.22);
+}
+
+headerbar button:hover,
+headerbar button:checked {
+    background-color: @selection;
+}
+
+.nautilus-pathbar {
+    min-height: 37px;
+    background-color: @background;
+}
+
+.navigation-sidebar {
+    background-color: @sidebar_bg_color;
+    border-right: 1px solid alpha(@accent, 0.18);
+}
+
+.navigation-sidebar row:hover {
+    background-color: alpha(@selection, 0.62);
+}
+
+.navigation-sidebar row:selected {
+    background-color: @selection;
+    color: @bright_white;
+    box-shadow: inset 3px 0 @accent;
+}
+
+.navigation-sidebar separator {
+    background-color: alpha(@bright_black, 0.24);
+}
+
+/* Align the first navigator row with the first content row. */
+.nautilus-grid-view gridview,
+.nautilus-list-view columnview > listview {
+    padding-top: 5px;
+}
+
+.nautilus-grid-view gridview > child.activatable:hover {
+    background-color: alpha(@selection, 0.52);
+}
+
+.nautilus-grid-view gridview > child:selected {
+    background-color: @selection;
+}
+
+.nautilus-list-view columnview > listview > row.activatable:hover {
+    background-color: alpha(@selection, 0.52);
+}
+
+.nautilus-list-view columnview > listview > row:selected {
+    background-color: @selection;
+    box-shadow: inset 3px 0 @accent;
+}
+
+rubberband {
+    background-color: alpha(@selection, 0.52);
+    border: 1px solid @accent;
 }
 
 toast button.circular.flat.image-button:hover {
