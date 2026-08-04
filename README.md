@@ -24,6 +24,12 @@ The link command can be skipped when that theme path already exists.
 - Standalone Base24, Zed, VS Code, Helix, Neovim, Obsidian, and Pi palette coverage
 - Seven matching corporate, terminal, and hazard-display wallpapers
 
+## Integration Notes
+
+Omarchy applies the core palette, shell, Hyprland, wallpaper, terminal, and generated app themes when the theme is selected. The root `vscode-theme.json` also participates in Omarchy 4's generated local-extension workflow for VS Code, VSCodium, and Cursor.
+
+The standalone `vscode-extension/` package and the GTK, Aether, Zed, Zellij, Warp, and Base24 files are optional integration assets. They require the corresponding application plus an app-specific import, Aether workflow, THPM setup, or manual installation; their presence in the theme directory alone does not activate them.
+
 ## Wallpapers
 
 <table>

@@ -20,6 +20,15 @@ fg = "#C9C3B2"
 light_fg = "#E0DCCB"
 bright_fg = "#FBFBF3"
 
+# Canonical Omarchy names mirror the compact Aether aliases above so current
+# templates resolve these authored shades instead of deriving fallbacks.
+dark_background = "#080C09"
+darker_background = "#050806"
+lighter_background = "#151A16"
+dark_foreground = "#8B9288"
+light_foreground = "#E0DCCB"
+bright_foreground = "#FBFBF3"
+
 # Semantic states use the theme's own industrial hues rather than a generic
 # red/green/blue spread.
 red = "#C45E2B"       # error / destructive / fault
@@ -32,6 +41,7 @@ orange = "#D47A22"    # action / changed / pending
 brown = "#A75F29"     # deprecated / embedded / special
 
 error = "#C45E2B"
+error_text = "#F08A45"
 success = "#45A86F"
 warning = "#D8C638"
 info = "#56B997"
