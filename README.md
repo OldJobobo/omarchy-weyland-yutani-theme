@@ -8,7 +8,15 @@ A dark industrial Omarchy theme built from smoked machinery, aged terminal bone,
 
 ## Install
 
-From a local checkout, link the theme into Omarchy and apply it:
+Install and apply the theme directly from GitHub:
+
+```bash
+omarchy theme install https://github.com/OldJobobo/omarchy-weyland-yutani-theme.git
+```
+
+### Local development
+
+From a local checkout, link the repository into Omarchy and apply it:
 
 ```bash
 ln -s "$(pwd)" ~/.config/omarchy/themes/weyland-yutani

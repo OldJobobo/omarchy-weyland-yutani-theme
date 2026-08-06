@@ -4,6 +4,14 @@
     "description": "Weyland-Yutani industrial color theme for Omarchy",
     "publisher": "local",
     "version": "1.0.0",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/OldJobobo/omarchy-weyland-yutani-theme.git",
+        "directory": "vscode-extension"
+    },
+    "files": [
+        "themes/aether-color-theme.json"
+    ],
     "engines": {
         "vscode": "^1.70.0"
     },
