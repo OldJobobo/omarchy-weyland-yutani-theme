@@ -21,14 +21,17 @@ The link command can be skipped when that theme path already exists.
 
 - A Hyprland 0.55+ Lua treatment with square equipment geometry, mechanical motion, phosphor shadow, and animated telemetry borders
 - Coordinated Omarchy shell, GTK, launcher, notification, lock-screen, terminal, and editor surfaces
-- Standalone Base24, Zed, VS Code, Helix, Neovim, Obsidian, and Pi palette coverage
+- Standalone Base24, Zed, VS Code, Helix, Neovim, Obsidian, Pi, and Vencord palette coverage
+- A MU/TH/UR-inspired Vencord interface with operational communications-log anatomy, a phosphor coordinate-grid history surface, an operator dock, crew-manifest navigation, diagnostic overlays, and semantic equipment states
 - Seven matching corporate, terminal, and hazard-display wallpapers
 
 ## Integration Notes
 
 Omarchy applies the core palette, shell, Hyprland, wallpaper, terminal, and generated app themes when the theme is selected. The root `vscode-theme.json` also participates in Omarchy 4's generated local-extension workflow for VS Code, VSCodium, and Cursor.
 
-The standalone `vscode-extension/` package and the GTK, Aether, Zed, Zellij, Warp, and Base24 files are optional integration assets. They require the corresponding application plus an app-specific import, Aether workflow, THPM setup, or manual installation; their presence in the theme directory alone does not activate them.
+The standalone `vscode-extension/` package and the GTK, Aether, Vencord, Zed, Zellij, Warp, and Base24 files are optional integration assets. They require the corresponding application plus an app-specific import, Aether workflow, THPM setup, or manual installation; their presence in the theme directory alone does not activate them.
+
+With THPM's standard Discord integration enabled, `vencord.theme.css` is installed into supported Vencord and Vesktop theme directories when this theme is applied. It intentionally uses no remote CSS imports.
 
 ## Wallpapers
 

@@ -1,0 +1,1184 @@
+/**
+ * @name Weyland-Yutani MU/TH/UR
+ * @description A restrained shipboard terminal interface for Vencord and Vesktop.
+ * @author OldJobobo
+ * @version 0.1.0
+ * @source https://github.com/OldJobobo/omarchy-weyland-yutani-theme
+ */
+
+/*
+ * Design notes
+ * - Discord variables carry the palette wherever possible.
+ * - Component selectors are reserved for the MU/TH/UR status-rail language.
+ * - No remote imports, animated CRT effects, or global text distortion.
+ */
+
+:root {
+  /* Canonical Weyland-Yutani palette from colors.toml and shell.toml. */
+  --wy-void: #050806;
+  --wy-recessed: #080c09;
+  --wy-terminal: #0a0c0a;
+  --wy-raised: #151a16;
+  --wy-selection: #24372e;
+  --wy-equipment: #383a33;
+  --wy-equipment-raised: #45473e;
+  --wy-overlay: color-mix(in srgb, var(--wy-raised) 78%, var(--wy-equipment));
+  --wy-rule: #748077;
+
+  --wy-text: #c9c3b2;
+  --wy-text-muted: #7d877e;
+  --wy-text-muted-raised: #afae9e;
+  --wy-text-dark: #0a0c0a;
+  --wy-text-bright: #fbfbf3;
+
+  --wy-hazard: #d8c638;
+  --wy-hazard-bright: #f8d007;
+  --wy-telemetry: #56b997;
+  --wy-telemetry-bright: #70d9b0;
+  --wy-link: #3d8c75;
+  --wy-live: #45a86f;
+  --wy-action: #d47a22;
+  --wy-fault: #c45e2b;
+  --wy-fault-text: #f08a45;
+
+  /* Theme primitives. */
+  --wy-font-body: "IBM Plex Sans", Inter, "Noto Sans", system-ui, sans-serif;
+  --wy-font-identity: "IBM Plex Mono", "Iosevka Nerd Font Mono", "Noto Sans Mono", ui-monospace, monospace;
+  --wy-font-utility: var(--wy-font-identity);
+  --wy-rule-subtle: color-mix(in srgb, var(--wy-rule) 44%, transparent);
+  --wy-rule-strong: color-mix(in srgb, var(--wy-rule) 72%, transparent);
+  --wy-hover: color-mix(in srgb, var(--wy-raised) 82%, var(--wy-terminal));
+  --wy-history-grid: linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--wy-telemetry) 8%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--wy-telemetry) 7%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--wy-rule) 13%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--wy-rule) 11%, transparent) 1px,
+      transparent 1px
+    );
+  --wy-focus-ring: 0 0 0 2px var(--wy-hazard);
+  --wy-fast: 100ms ease-out;
+
+  /* Keep Discord geometry hard and equipment-like without breaking controls. */
+  --radius-xs: 1px;
+  --radius-sm: 2px;
+  --radius-md: 2px;
+  --radius-lg: 3px;
+  --radius-xl: 3px;
+  --radius-xxl: 4px;
+  --button-border-radius: 2px;
+  --button-border-radius-lg: 3px;
+  --custom-app-top-bar-item-radius: 2px;
+  --custom-base-tile-border-radius: 3px;
+  --custom-emoji-picker-border-radius: 3px;
+
+  /* Validated against the live visual-refresh layout. */
+  --custom-layout-sidebar-width: min(336px, 28vw);
+  --custom-guild-sidebar-width: min(336px, 28vw);
+  --custom-guild-list-width: 58px;
+  --custom-channel-header-height: 56px;
+  --custom-channel-textarea-text-area-height: 50px;
+  --custom-member-list-width: 216px;
+  --custom-category-channel-space-before-category: 12px;
+}
+
+.theme-dark,
+.theme-darker,
+.theme-midnight,
+.visual-refresh.theme-dark,
+.visual-refresh.theme-darker,
+.visual-refresh.theme-midnight {
+  /* Current and legacy Discord surface variables. */
+  --background-primary: var(--wy-terminal) !important;
+  --background-secondary: var(--wy-recessed) !important;
+  --background-secondary-alt: var(--wy-terminal) !important;
+  --background-tertiary: var(--wy-void) !important;
+  --background-accent: var(--wy-selection) !important;
+  --background-floating: var(--wy-overlay) !important;
+  --background-mobile-primary: var(--wy-terminal) !important;
+  --background-mobile-secondary: var(--wy-recessed) !important;
+  --background-nested-floating: var(--wy-raised) !important;
+
+  --background-base-lowest: var(--wy-void) !important;
+  --background-base-lower: var(--wy-recessed) !important;
+  --background-base-low: var(--wy-terminal) !important;
+  --background-base-tertiary: var(--wy-recessed) !important;
+  --background-surface-high: var(--wy-raised) !important;
+  --background-surface-higher: color-mix(in srgb, var(--wy-raised) 78%, var(--wy-equipment)) !important;
+  --background-surface-highest: var(--wy-equipment) !important;
+
+  --bg-base-primary: var(--wy-terminal) !important;
+  --bg-base-secondary: var(--wy-recessed) !important;
+  --bg-base-tertiary: var(--wy-void) !important;
+  --bg-surface-raised: var(--wy-raised) !important;
+  --bg-surface-overlay: var(--wy-overlay) !important;
+  --bg-overlay-2: var(--wy-raised) !important;
+  --bg-overlay-3: var(--wy-equipment) !important;
+  --modal-background: var(--wy-overlay) !important;
+  --modal-footer-background: var(--wy-recessed) !important;
+
+  /* Interaction surfaces. */
+  --background-mod-muted: color-mix(in srgb, var(--wy-raised) 56%, transparent) !important;
+  --background-mod-subtle: var(--wy-hover) !important;
+  --background-mod-normal: color-mix(in srgb, var(--wy-selection) 72%, var(--wy-raised)) !important;
+  --background-mod-strong: var(--wy-selection) !important;
+  --background-modifier-accent: var(--wy-rule-subtle) !important;
+  --background-modifier-hover: var(--wy-hover) !important;
+  --background-modifier-active: color-mix(in srgb, var(--wy-selection) 78%, var(--wy-raised)) !important;
+  --background-modifier-selected: var(--wy-selection) !important;
+  --background-message-hover: color-mix(in srgb, var(--wy-raised) 72%, transparent) !important;
+  --background-mentioned: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--wy-hazard) 5%, var(--wy-terminal)) 0%,
+    color-mix(in srgb, var(--wy-hazard) 2%, var(--wy-terminal)) 58%,
+    transparent 100%
+  ) !important;
+  --background-mentioned-hover: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--wy-hazard) 7%, var(--wy-terminal)) 0%,
+    color-mix(in srgb, var(--wy-hazard) 3%, var(--wy-terminal)) 58%,
+    transparent 100%
+  ) !important;
+  --mention-background: color-mix(in srgb, var(--wy-action) 18%, var(--wy-terminal)) !important;
+  --mention-foreground: var(--wy-text-bright) !important;
+
+  /* Text hierarchy. */
+  --text-default: var(--wy-text) !important;
+  --text-strong: var(--wy-text-bright) !important;
+  --text-normal: var(--wy-text) !important;
+  --text-primary: var(--wy-text) !important;
+  --text-secondary: color-mix(in srgb, var(--wy-text) 72%, var(--wy-text-muted)) !important;
+  --text-muted: var(--wy-text-muted-raised) !important;
+  --text-link: var(--wy-telemetry-bright) !important;
+  --text-brand: var(--wy-hazard) !important;
+  --text-feedback-critical: var(--wy-fault-text) !important;
+  --header-primary: var(--wy-text-bright) !important;
+  --header-secondary: var(--wy-text) !important;
+  --interactive-text-default: var(--wy-text) !important;
+  --interactive-text-hover: var(--wy-text-bright) !important;
+  --interactive-text-active: var(--wy-hazard-bright) !important;
+  --interactive-normal: var(--wy-text) !important;
+  --interactive-hover: var(--wy-text-bright) !important;
+  --interactive-active: var(--wy-hazard-bright) !important;
+  --interactive-muted: var(--wy-text-muted-raised) !important;
+  --interactive-background-hover: var(--wy-hover) !important;
+  --interactive-background-active: color-mix(in srgb, var(--wy-selection) 78%, var(--wy-raised)) !important;
+  --interactive-background-selected: var(--wy-selection) !important;
+  --interactive-icon-default: var(--wy-text) !important;
+  --interactive-icon-hover: var(--wy-text-bright) !important;
+  --interactive-icon-active: var(--wy-hazard-bright) !important;
+  --channels-default: var(--wy-text-muted) !important;
+  --channels-default-muted: var(--wy-text-muted) !important;
+  --channels-default-unread: var(--wy-text) !important;
+
+  /* Brand, focus, input, and selection. */
+  --brand-500: var(--wy-action) !important;
+  --brand-560: color-mix(in srgb, var(--wy-action) 78%, var(--wy-terminal)) !important;
+  --brand-experiment: var(--wy-action) !important;
+  --brand-experiment-560: color-mix(in srgb, var(--wy-action) 78%, var(--wy-terminal)) !important;
+  --focus-primary: var(--wy-hazard) !important;
+  --border-subtle: var(--wy-rule-subtle) !important;
+  --border-muted: var(--wy-rule-subtle) !important;
+  --border-normal: var(--wy-rule-strong) !important;
+  --border-strong: var(--wy-rule) !important;
+  --border-focus: var(--wy-hazard) !important;
+  --input-background-default: var(--wy-raised) !important;
+  --input-background: var(--wy-raised) !important;
+  --input-border-default: var(--wy-rule-strong) !important;
+  --input-border: var(--wy-rule-strong) !important;
+  --input-border-hover: var(--wy-link) !important;
+  --input-border-active: var(--wy-hazard) !important;
+  --input-border-focus: var(--wy-hazard) !important;
+  --input-placeholder-text: var(--wy-text-muted-raised) !important;
+  --channeltextarea-background: var(--wy-raised) !important;
+  --channel-icon: var(--wy-telemetry) !important;
+
+  /* Buttons and semantic states. */
+  --button-filled-brand-background: var(--wy-action) !important;
+  --button-filled-brand-background-hover: color-mix(in srgb, var(--wy-action) 84%, var(--wy-text-bright)) !important;
+  --button-filled-brand-background-active: color-mix(in srgb, var(--wy-action) 76%, var(--wy-terminal)) !important;
+  --button-filled-brand-text: var(--wy-text-dark) !important;
+
+  --button-positive-background: var(--wy-live) !important;
+  --button-positive-background-hover: color-mix(in srgb, var(--wy-live) 84%, var(--wy-text-bright)) !important;
+  --button-positive-text: var(--wy-text-dark) !important;
+
+  --button-secondary-background: var(--wy-raised) !important;
+  --button-secondary-background-hover: var(--wy-selection) !important;
+  --button-secondary-text: var(--wy-text) !important;
+
+  --button-danger-background: var(--wy-fault) !important;
+  --button-danger-background-hover: color-mix(in srgb, var(--wy-fault) 84%, var(--wy-fault-text)) !important;
+  --button-danger-text: var(--wy-text-dark) !important;
+
+  --background-feedback-positive: var(--wy-live) !important;
+  --background-feedback-info: var(--wy-telemetry) !important;
+  --background-feedback-warning: var(--wy-hazard) !important;
+  --background-feedback-critical: var(--wy-fault) !important;
+  --status-online: var(--wy-live) !important;
+  --status-positive: var(--wy-live) !important;
+  --status-positive-background: var(--wy-live) !important;
+  --status-warning: var(--wy-hazard) !important;
+  --status-warning-background: var(--wy-hazard) !important;
+  --status-danger: var(--wy-fault) !important;
+  --status-danger-background: var(--wy-fault) !important;
+  --status-speaking: var(--wy-telemetry) !important;
+  --icon-feedback-positive: var(--wy-live) !important;
+  --icon-feedback-info: var(--wy-telemetry) !important;
+  --icon-feedback-warning: var(--wy-hazard) !important;
+  --icon-feedback-critical: var(--wy-fault-text) !important;
+  --icon-status-idle: var(--wy-hazard) !important;
+  --icon-status-offline: var(--wy-text-muted-raised) !important;
+
+  /* Scrollbars and code surfaces. */
+  --scrollbar-thin-thumb: var(--wy-rule) !important;
+  --scrollbar-thin-track: transparent !important;
+  --scrollbar-auto-thumb: var(--wy-rule) !important;
+  --scrollbar-auto-track: var(--wy-recessed) !important;
+  --background-code: var(--wy-recessed) !important;
+}
+
+/* Typography: readable chat, technical chrome. */
+[class*="timestamp"],
+[class*="botTag"],
+[class*="numberBadge"],
+[class*="textBadge"],
+code,
+pre {
+  font-family: var(--wy-font-utility) !important;
+  font-variant-numeric: tabular-nums;
+}
+
+#channels h3,
+#channels h3 * {
+  font-family: var(--wy-font-utility) !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+[class*="titleWrapper"] [class*="title"],
+[class*="titleWrapper"] [class*="topic"],
+[class*="headerBar"] [class*="title"] {
+  letter-spacing: 0.025em;
+}
+
+[class*="titleWrapper__9293f"] [class*="title__9293f"] {
+  color: var(--wy-text-bright) !important;
+  font-size: 15px !important;
+  font-weight: 650 !important;
+}
+
+[class*="botTag_"] {
+  background: var(--wy-equipment) !important;
+  border: 1px solid var(--wy-rule-subtle) !important;
+  border-radius: 1px !important;
+  color: var(--wy-text-bright) !important;
+  font-family: var(--wy-font-utility) !important;
+}
+
+[class*="subtitleContainer_"] [class*="topic_"] {
+  color: var(--wy-text-muted-raised) !important;
+  font-size: 13px !important;
+}
+
+/* Main equipment shell, validated against current visual-refresh classes. */
+@media (min-width: 1100px) {
+  [class*="base__5e434"] {
+    grid-template-columns: [start] 58px [guildsEnd] 278px [channelsEnd] minmax(0, 1fr) [end] !important;
+  }
+}
+
+[class*="guilds__"] {
+  background: var(--wy-void) !important;
+  border-right: 1px solid var(--wy-rule-subtle) !important;
+}
+
+[data-list-item-id^="guildsnav___"] {
+  border-radius: 3px !important;
+  transition: background-color var(--wy-fast), box-shadow var(--wy-fast);
+}
+
+[data-list-item-id^="guildsnav___"] img,
+[data-list-item-id^="guildsnav___"] [class*="childWrapper"] {
+  border-radius: 2px !important;
+  filter: grayscale(0.72) saturate(0.48) brightness(0.76);
+  opacity: 0.76;
+  transition: filter var(--wy-fast), opacity var(--wy-fast);
+}
+
+[data-list-item-id^="guildsnav___"]:is(:hover, [aria-selected="true"]) img,
+[data-list-item-id^="guildsnav___"]:is(:hover, [aria-selected="true"]) [class*="childWrapper"] {
+  filter: none;
+  opacity: 1;
+}
+
+[data-list-item-id^="guildsnav___"][aria-selected="true"] {
+  background: var(--wy-selection) !important;
+  box-shadow: none !important;
+}
+
+[class*="sidebarList__"] {
+  background: var(--wy-recessed) !important;
+  border: 0 !important;
+  border-right: 1px solid var(--wy-rule-subtle) !important;
+  border-radius: 0 !important;
+  width: 100% !important;
+}
+
+[class*="sidebarList__"] > nav {
+  width: 100% !important;
+}
+
+[class*="container_f37cb1"] {
+  background: color-mix(in srgb, var(--wy-raised) 78%, var(--wy-recessed)) !important;
+  border-bottom: 1px solid var(--wy-rule-subtle) !important;
+}
+
+[class*="subtitleContainer_"] > [class*="container__"] {
+  background: color-mix(in srgb, var(--wy-raised) 76%, var(--wy-terminal)) !important;
+  border-bottom: 1px solid var(--wy-rule-subtle) !important;
+}
+
+[class*="upperContainer__"] {
+  padding: 0 10px 0 12px !important;
+}
+
+[class*="toolbar__"] {
+  gap: 4px !important;
+  padding-left: 8px !important;
+}
+
+[class*="toolbar__"] > [class*="iconWrapper__"] {
+  align-items: center;
+  border-radius: 2px !important;
+  display: flex;
+  height: 32px;
+  justify-content: center;
+  transition: background-color var(--wy-fast), color var(--wy-fast);
+  width: 32px;
+}
+
+[class*="toolbar__"] > [class*="iconWrapper__"]:hover {
+  background: var(--wy-selection) !important;
+}
+
+[class*="search_c322aa"] {
+  background: var(--wy-recessed) !important;
+  border: 1px solid var(--wy-rule-subtle) !important;
+  border-radius: 2px !important;
+  height: 30px !important;
+}
+
+[class*="panels__"] {
+  background: color-mix(in srgb, var(--wy-raised) 82%, var(--wy-terminal)) !important;
+  border: 0 !important;
+  border-top: 1px solid var(--wy-rule-strong) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+[class*="panels__"] [class*="container__37e49"] {
+  min-height: 56px !important;
+  padding: 8px !important;
+}
+
+[class*="panels__"] [class*="button__67645"] {
+  border: 0 !important;
+  border-radius: 0 !important;
+  height: 36px !important;
+  min-width: 34px !important;
+  transition: background-color var(--wy-fast), color var(--wy-fast);
+}
+
+[class*="panels__"] [class*="button__67645"] {
+  background: transparent !important;
+}
+
+[class*="panels__"] [class*="button__67645"]:hover,
+[class*="panels__"] [class*="button__67645"]:focus-visible {
+  background: var(--wy-selection) !important;
+}
+
+[class*="panels__"] [class*="avatarWrapper_"],
+[class*="panels__"] [class*="nameTag_"] {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* Member directory: recessed crew manifest. */
+[class*="membersWrap_"] {
+  background: var(--wy-recessed) !important;
+  border-left: 1px solid var(--wy-rule-subtle) !important;
+  box-shadow: none !important;
+}
+
+[class*="membersGroup_"] {
+  background: var(--wy-recessed) !important;
+  color: var(--wy-text-muted-raised) !important;
+  font-family: var(--wy-font-utility) !important;
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  height: 28px !important;
+  letter-spacing: 0.1em;
+  padding: 12px 12px 4px !important;
+  position: sticky;
+  text-transform: uppercase;
+  top: 0;
+  z-index: 2;
+}
+
+[class*="member__"] {
+  border: 0 !important;
+  border-radius: 0 !important;
+  margin: 0 8px !important;
+  max-width: calc(100% - 16px) !important;
+  min-height: 38px !important;
+}
+
+[class*="membersWrap_"] [class*="avatar_"] {
+  border-radius: 2px !important;
+}
+
+@media (min-width: 1200px) {
+  [class*="membersWrap_"],
+  [class*="membersWrap_"] > [class*="members_"] {
+    min-width: 216px !important;
+    width: 216px !important;
+  }
+}
+
+[class*="member__"]:hover,
+[class*="member__"][class*="selected_"] {
+  background: var(--wy-hover) !important;
+  box-shadow: none !important;
+}
+
+/* MU/TH/UR channel history: a static shipboard coordinate plotting surface. */
+[class*="chatContent"] {
+  background-color: var(--wy-terminal) !important;
+  background-image: var(--wy-history-grid) !important;
+  background-position: -1px -1px !important;
+  background-size: 32px 32px, 32px 32px, 128px 128px, 128px 128px !important;
+  box-shadow:
+    inset 0 0 36px color-mix(in srgb, var(--wy-telemetry) 10%, transparent),
+    0 0 20px color-mix(in srgb, var(--wy-telemetry) 14%, transparent) !important;
+}
+
+/* Dedicated call views remain neutral; inline media keeps the surrounding history surface. */
+[class*="chatContent"]:has([class*="callContainer"]) {
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+/* Channel state rail: validated against wrapper__2ea32/link__2ea32. */
+#channels [class*="wrapper__2ea32"] [class*="link__2ea32"] {
+  border-radius: 2px !important;
+  min-height: 30px;
+  transition: background-color var(--wy-fast), color var(--wy-fast), box-shadow var(--wy-fast);
+}
+
+#channels [class*="wrapper__2ea32"]:not([class*="modeSelected"]):hover [class*="link__2ea32"] {
+  background: var(--wy-hover) !important;
+  box-shadow: none !important;
+}
+
+#channels [class*="modeSelected__2ea32"] [class*="link__2ea32"] {
+  background: var(--wy-selection) !important;
+  box-shadow: inset 3px 0 0 var(--wy-hazard) !important;
+}
+
+#channels [class*="modeSelected__2ea32"] [class*="name__2ea32"] {
+  color: var(--wy-text-bright) !important;
+  font-weight: 650 !important;
+}
+
+/* Threads already carry Discord's native branch marker; do not stack a state rail on it. */
+#channels [class*="typeThread__2ea32"][class*="modeSelected__2ea32"] [class*="link__2ea32"] {
+  box-shadow: none !important;
+}
+
+#channels [class*="modeUnread"]:not([class*="modeSelected"]) [class*="name__2ea32"] {
+  color: var(--wy-text) !important;
+  font-weight: 600 !important;
+}
+
+#channels [class*="modeUnread"]:not([class*="modeSelected"]) [class*="icon__2ea32"] {
+  color: var(--wy-hazard) !important;
+}
+
+#channels [class*="focusTarget__"]:focus-visible + [class*="link__2ea32"] {
+  box-shadow: inset 3px 0 0 var(--wy-hazard) !important;
+}
+
+#channels [class*="typeThread__2ea32"] [class*="link__2ea32"] {
+  border: 0 !important;
+}
+
+/* Keep mention counts distinct from ordinary unread attention. */
+#channels [class*="numberBadge"],
+#channels [class*="textBadge"] {
+  background: var(--wy-action) !important;
+  color: var(--wy-text-dark) !important;
+  border-radius: 1px !important;
+  box-shadow: none !important;
+  font-weight: 700 !important;
+}
+
+/* Recessed transmission deck: one perimeter, no nested framing. */
+[class*="channelTextArea"] {
+  background: var(--wy-raised) !important;
+  border: 1px solid var(--wy-rule-strong) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+  min-height: 50px;
+  transition: border-color var(--wy-fast);
+}
+
+[class*="channelTextArea"]:focus-within,
+[class*="channelTextArea"]:has([contenteditable="true"]:focus-visible) {
+  border-color: var(--wy-hazard) !important;
+  box-shadow: none !important;
+  outline: 0 !important;
+}
+
+[class*="channelTextArea"] [contenteditable="true"]:focus-visible {
+  box-shadow: none !important;
+  outline: 0 !important;
+}
+
+[class*="channelTextArea"] [class*="scrollableContainer"],
+[class*="channelTextArea"] [class*="themedBackground"] {
+  background: transparent !important;
+  border-radius: inherit !important;
+}
+
+[class*="channelTextArea"] [class*="attachWrapper_"] {
+  border: 0 !important;
+  min-width: 44px;
+}
+
+[class*="channelTextArea"] [class*="buttons_"] {
+  border: 0 !important;
+  gap: 0 !important;
+  padding-left: 4px;
+}
+
+/* Operational communications log without decorative row framing. */
+[id^="chat-messages-"] > [class*="message__"] {
+  background-image: none !important;
+  border: 0 !important;
+}
+
+[id^="chat-messages-"] > [class*="message__"][class*="groupStart_"] {
+  border: 0 !important;
+  padding-top: 9px !important;
+}
+
+[id^="chat-messages-"] [class*="avatar_"] {
+  border-radius: 2px !important;
+}
+
+[id^="chat-messages-"] [class*="headerText_"],
+[id^="chat-messages-"] [class*="username_"] {
+  font-family: var(--wy-font-identity) !important;
+  font-size: 12.5px !important;
+  font-weight: 650 !important;
+}
+
+[id^="chat-messages-"] [class*="timestamp_"] {
+  font-family: var(--wy-font-utility) !important;
+  font-size: 10px !important;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+}
+
+[id^="chat-messages-"] [class*="botTag_"] {
+  background: var(--wy-equipment) !important;
+  border: 1px solid var(--wy-rule-subtle) !important;
+  border-radius: 1px !important;
+  color: var(--wy-text-bright) !important;
+  font-family: var(--wy-font-utility) !important;
+}
+
+[id^="chat-messages-"]:hover > [class*="message__"],
+[class*="messageListItem__"]:hover > [class*="message__"] {
+  background: var(--background-message-hover) !important;
+  border-radius: 0 !important;
+}
+
+[id^="chat-messages-"] > [class*="mentioned__"] {
+  background: var(--background-mentioned) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: inset 3px 0 0 var(--wy-hazard) !important;
+}
+
+[id^="chat-messages-"] > [class*="mentioned__"]::before {
+  display: none !important;
+}
+
+[id^="chat-messages-"] > [class*="mentioned__"]:hover {
+  background: var(--background-mentioned-hover) !important;
+}
+
+[id^="chat-messages-"] [class*="messageContent_"]:not([class*="repliedTextContent_"]) {
+  color: var(--wy-text) !important;
+  font-family: var(--wy-font-body) !important;
+  font-size: 15px;
+  line-height: 1.55;
+  max-width: 82ch;
+}
+
+[id^="chat-messages-"] [class*="repliedTextContent_"] {
+  color: var(--wy-text-muted-raised) !important;
+}
+
+[id^="chat-messages-"] [class*="messageContent_"] a:not([class*="mention"]) {
+  color: var(--wy-telemetry) !important;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--wy-telemetry) 74%, transparent);
+  text-underline-offset: 0.14em;
+}
+
+[id^="chat-messages-"] [class*="messageContent_"] a:not([class*="mention"]):hover {
+  color: var(--wy-telemetry-bright) !important;
+  text-decoration-color: currentColor;
+}
+
+[class*="markup"] code {
+  background: var(--wy-recessed) !important;
+  border: 0 !important;
+  border-radius: 1px !important;
+  color: var(--wy-text) !important;
+  text-shadow: none !important;
+}
+
+[class*="markup"] pre {
+  background: var(--wy-recessed) !important;
+  border: 1px solid var(--wy-rule-subtle) !important;
+  border-radius: 1px !important;
+  color: var(--wy-text) !important;
+  text-shadow: none !important;
+}
+
+[class*="markup"] pre code {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+}
+
+[id^="chat-messages-"] [class*="markup_"] pre {
+  max-width: min(82ch, 100%);
+}
+
+/* Attachments, embeds, thread cards, and reactions use one equipment language. */
+[id^="chat-messages-"] [class*="embedFull_"] {
+  background: color-mix(in srgb, var(--wy-raised) 86%, var(--wy-terminal)) !important;
+  border: 0 !important;
+  border-left: 3px solid var(--wy-rule-subtle) !important;
+  border-radius: 2px !important;
+  max-width: 600px !important;
+}
+
+[id^="chat-messages-"] [class*="container__"]:has(> [class*="threadMessageAccessory_"]) {
+  background: color-mix(in srgb, var(--wy-raised) 72%, var(--wy-terminal)) !important;
+  border: 0 !important;
+  border-radius: 2px !important;
+}
+
+[class*="reaction__23977"] {
+  background: color-mix(in srgb, var(--wy-raised) 82%, transparent) !important;
+  border: 1px solid var(--wy-rule-subtle) !important;
+  border-radius: 2px !important;
+  min-height: 28px;
+  transition: background-color var(--wy-fast), border-color var(--wy-fast);
+}
+
+[class*="reaction__23977"]:hover {
+  background: var(--wy-selection) !important;
+  border-color: var(--wy-telemetry) !important;
+}
+
+[class*="reaction__23977"][class*="reactionMe_"] {
+  background: var(--wy-selection) !important;
+  border-color: var(--wy-hazard) !important;
+}
+
+[class*="reaction__23977"]:focus-visible {
+  border-color: var(--wy-hazard) !important;
+  outline: 0 !important;
+}
+
+/* Message actions, files, media, and upload staging share the equipment frame. */
+[class*="buttonsInner_"] {
+  background: var(--wy-overlay) !important;
+  border: 1px solid var(--wy-rule-strong) !important;
+  border-radius: 2px !important;
+  box-shadow: 0 10px 28px color-mix(in srgb, var(--wy-void) 78%, transparent) !important;
+  gap: 0 !important;
+  padding: 3px !important;
+}
+
+[class*="buttonsInner_"] > * + * {
+  border: 0 !important;
+}
+
+[class*="buttonsInner_"] [role="button"] {
+  border-radius: 1px !important;
+  min-height: 28px;
+  min-width: 28px;
+}
+
+[id^="chat-messages-"] :is(
+  [class*="attachment_"],
+  [class*="fileWrapper_"],
+  [class*="wrapperAudio_"],
+  [class*="voiceMessage_"]
+) {
+  background: color-mix(in srgb, var(--wy-raised) 86%, var(--wy-terminal)) !important;
+  border: 1px solid var(--wy-rule-subtle) !important;
+  border-radius: 2px !important;
+  box-shadow: none !important;
+}
+
+[class*="upload_"]:not(input),
+[class*="uploadContainer_"] {
+  background: var(--wy-raised) !important;
+  border: 1px solid var(--wy-rule-strong) !important;
+  border-radius: 2px !important;
+}
+
+[class*="upload_"] [role="progressbar"] {
+  border-radius: 0 !important;
+  color: var(--wy-telemetry) !important;
+}
+
+/* Private channels and Friends use the same state rail as guild navigation. */
+[class*="privateChannels_"] {
+  background: var(--wy-recessed) !important;
+}
+
+[class*="privateChannels_"] [class*="channel_"] {
+  border-radius: 2px !important;
+  min-height: 34px;
+}
+
+[class*="privateChannels_"] [class*="channel_"]:has([class*="interactive_"]:hover),
+[class*="privateChannels_"] [class*="interactive_"]:hover {
+  background: var(--wy-hover) !important;
+}
+
+[class*="privateChannels_"] [class*="interactiveSelected_"] {
+  background: var(--wy-selection) !important;
+  box-shadow: inset 3px 0 0 var(--wy-hazard) !important;
+}
+
+[class*="peopleColumn_"],
+[class*="peopleList_"] {
+  background: var(--wy-terminal) !important;
+}
+
+[class*="peopleListItem_"] {
+  border: 0 !important;
+  border-radius: 0 !important;
+  min-height: 58px;
+}
+
+[class*="peopleListItem_"]:is(:hover, :focus-within) {
+  background: var(--wy-hover) !important;
+  box-shadow: none !important;
+}
+
+[class*="nowPlayingColumn_"] {
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--wy-telemetry) 3%, transparent) 1px, transparent 1px),
+    var(--wy-recessed) !important;
+  background-size: 64px 64px !important;
+  border-left: 1px solid var(--wy-rule-subtle) !important;
+}
+
+[class*="nowPlayingColumn_"] [class*="itemCard_"] {
+  background: var(--wy-raised) !important;
+  border: 0 !important;
+  border-radius: 2px !important;
+}
+
+[class*="nowPlayingColumn_"] [class*="itemCard_"]:is(:hover, :focus-within) {
+  background: var(--wy-hover) !important;
+  box-shadow: none !important;
+}
+
+[class*="addFriend_"] {
+  background: var(--wy-action) !important;
+  color: var(--wy-text-dark) !important;
+}
+
+[class*="primary_a22cb0"] {
+  background: var(--wy-action) !important;
+  color: var(--wy-text-dark) !important;
+}
+
+[class*="primary_a22cb0"]:is(:hover, :focus-visible) {
+  background: color-mix(in srgb, var(--wy-action) 84%, var(--wy-text-bright)) !important;
+}
+
+[role="tablist"] [role="tab"] {
+  border-radius: 2px !important;
+}
+
+[role="tablist"] [role="tab"][aria-selected="true"] {
+  background: var(--wy-selection) !important;
+  box-shadow: none !important;
+  color: var(--wy-text-bright) !important;
+}
+
+/* Search, inbox, pins, and thread browsers are raised diagnostic trays. */
+[role="dialog"] > [class*="container__8cb2e"],
+[role="listbox"] {
+  background: var(--wy-overlay) !important;
+  border: 1px solid var(--wy-rule-strong) !important;
+  border-radius: 3px !important;
+  box-shadow: 0 18px 48px color-mix(in srgb, var(--wy-void) 84%, transparent) !important;
+}
+
+/* A dialog owns the perimeter; nested result lists do not draw another one. */
+[role="dialog"] > [class*="container__8cb2e"] [role="listbox"] {
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* The threads popout owns this perimeter through its outer wrapper below. */
+[class*="browser_d98031"] {
+  background: var(--wy-overlay) !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+[role="listbox"] [role="option"] {
+  border-radius: 2px !important;
+  min-height: 34px;
+}
+
+[role="listbox"] [role="option"]:is(:hover, [aria-selected="true"]) {
+  background: var(--wy-selection) !important;
+  box-shadow: inset 3px 0 0 var(--wy-hazard) !important;
+}
+
+[class*="browser_d98031"] [class*="header_d9c882"] {
+  border-bottom: 1px solid var(--wy-rule-subtle) !important;
+}
+
+[class*="browser_d98031"] [class*="container__6764b"] {
+  background: var(--wy-raised) !important;
+  border: 0 !important;
+  border-radius: 2px !important;
+}
+
+[class*="browser_d98031"] [class*="container__6764b"]:is(:hover, :focus-within) {
+  background: var(--wy-hover) !important;
+  box-shadow: none !important;
+}
+:is(
+  [class*="searchResultsWrap_"],
+  [class*="messagesPopoutWrap_"],
+  [class*="recentMentionsPopout_"],
+  [class*="threadsPopout_"]
+) {
+  background: var(--wy-overlay) !important;
+  border: 1px solid var(--wy-rule-strong) !important;
+  border-radius: 3px !important;
+  box-shadow: 0 18px 48px color-mix(in srgb, var(--wy-void) 84%, transparent) !important;
+}
+
+:is(
+  [class*="searchResult_"],
+  [class*="messageGroupWrapper_"],
+  [class*="threadCard_"]
+) {
+  background: var(--wy-raised) !important;
+  border: 0 !important;
+  border-radius: 2px !important;
+}
+
+:is(
+  [class*="searchResult_"],
+  [class*="messageGroupWrapper_"],
+  [class*="threadCard_"]
+):is(:hover, :focus-within) {
+  background: var(--wy-hover) !important;
+  box-shadow: none !important;
+}
+
+/* Profiles and expression pickers use sectional raised-equipment geometry. */
+:is([class*="userProfileOuter_"], [class*="outer_c0bea0"][class*="user-profile-popout"]) {
+  background: var(--wy-overlay) !important;
+  border: 1px solid var(--wy-rule-strong) !important;
+  border-radius: 3px !important;
+  box-shadow: 0 18px 48px color-mix(in srgb, var(--wy-void) 84%, transparent) !important;
+}
+
+[class*="userProfileOuter_"] [class*="userProfileInner_"],
+[class*="outer_c0bea0"][class*="user-profile-popout"] [class*="inner_c0bea0"] {
+  background: var(--wy-raised) !important;
+  border-radius: 2px !important;
+}
+
+:is([class*="userProfileOuter_"], [class*="outer_c0bea0"][class*="user-profile-popout"]) :is(
+  [class*="section_"],
+  [class*="activity_"],
+  [class*="menuOverlay_"]
+) {
+  background: var(--wy-recessed) !important;
+  border: 0 !important;
+  border-radius: 2px !important;
+}
+
+[class*="outer_c0bea0"][class*="user-profile-popout"] [class*="fill_b83360"] {
+  filter: brightness(0.62) saturate(0.5);
+}
+
+[class*="outer_c0bea0"][class*="user-profile-popout"] [class*="menuItem_"] {
+  min-height: 38px !important;
+}
+
+[class*="contentWrapper_"]:has([role="tablist"]) {
+  background: var(--wy-overlay) !important;
+  border: 1px solid var(--wy-rule-strong) !important;
+  border-radius: 3px !important;
+  box-shadow: 0 18px 48px color-mix(in srgb, var(--wy-void) 84%, transparent) !important;
+}
+
+/* The expression wrapper owns the flyout perimeter; its picker is only content. */
+[class*="contentWrapper_"]:has([role="tablist"]) [class*="emojiPicker_"] {
+  background: var(--wy-overlay) !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Full settings modal: a framed maintenance console, not a floating gray card. */
+[class*="modal_e44912"] {
+  background: var(--wy-terminal) !important;
+  border: 1px solid var(--wy-rule-strong) !important;
+  border-radius: 3px !important;
+  box-shadow:
+    0 24px 72px color-mix(in srgb, var(--wy-void) 88%, transparent),
+    0 0 28px color-mix(in srgb, var(--wy-telemetry) 10%, transparent) !important;
+}
+
+[class*="modal_e44912"] [class*="sidebar__409aa"] {
+  background: var(--wy-recessed) !important;
+  border-right: 1px solid var(--wy-rule-subtle) !important;
+}
+
+[class*="modal_e44912"] [class*="contentHeader_"] {
+  background: color-mix(in srgb, var(--wy-raised) 76%, var(--wy-terminal)) !important;
+  border-bottom: 1px solid var(--wy-rule-subtle) !important;
+}
+
+[class*="modal_e44912"] [class*="contentBody_"] {
+  background: var(--wy-terminal) !important;
+  max-width: none;
+}
+
+[class*="modal_e44912"] [class*="contentBody_"] [class*="panel__6131a"] {
+  margin-inline: auto;
+  max-width: 820px;
+}
+
+[class*="modal_e44912"] :is(h1, h2, h3) {
+  font-family: var(--wy-font-identity) !important;
+  letter-spacing: 0.03em;
+}
+
+[class*="modal_e44912"] h2 {
+  border: 0 !important;
+  font-size: 15px !important;
+  padding-bottom: 10px;
+}
+
+[class*="modal_e44912"] [class*="sidebar__409aa"] [role="tab"],
+[class*="modal_e44912"] [class*="sidebar__409aa"] [class*="item_"] {
+  border-radius: 2px !important;
+  min-height: 34px;
+}
+
+[class*="modal_e44912"] [class*="sidebar__409aa"] :is(
+  [role="tab"][aria-selected="true"],
+  [class*="item_"][class*="selected_"],
+  [class*="item_"][class*="active_"]
+) {
+  background: var(--wy-selection) !important;
+  box-shadow: none !important;
+  color: var(--wy-text-bright) !important;
+}
+
+/* Parent settings sections stay quiet when a nested subpage owns the state rail. */
+[class*="modal_e44912"] [class*="item_caf372"][class*="active_caf372"] {
+  box-shadow: none !important;
+}
+
+[class*="modal_e44912"] :is(input, textarea, select) {
+  background: var(--wy-raised) !important;
+  border: 1px solid var(--wy-rule-strong) !important;
+  border-radius: 2px !important;
+}
+
+[class*="modal_e44912"] button:not([aria-label]) {
+  border-radius: 2px !important;
+  min-height: 36px;
+  min-width: 96px;
+}
+
+[class*="modal_e44912"] [role="switch"] {
+  border: 1px solid var(--wy-rule-strong) !important;
+  border-radius: 2px !important;
+}
+
+[class*="modal_e44912"] [role="switch"][aria-checked="true"] {
+  background: var(--wy-telemetry) !important;
+  border-color: var(--wy-telemetry-bright) !important;
+}
+
+[class*="modal_e44912"] [class*="subnav_"] > div:has([class*="active_"]) {
+  background: var(--wy-selection) !important;
+  border-radius: 2px !important;
+  padding: 6px 10px !important;
+}
+
+/* Menus and tooltips: compact raised diagnostic overlays. */
+[role="menu"] {
+  background: var(--wy-overlay) !important;
+  border: 1px solid var(--wy-rule-strong) !important;
+  border-radius: 3px !important;
+  box-shadow: 0 16px 40px color-mix(in srgb, var(--wy-void) 82%, transparent) !important;
+  padding: 4px !important;
+}
+
+[role="menuitem"] {
+  border-radius: 2px !important;
+  min-height: 32px;
+}
+
+[role="menuitem"]:hover,
+[role="menuitem"]:focus-visible,
+[role="menuitem"][aria-checked="true"] {
+  background: var(--wy-selection) !important;
+}
+
+[role="menuitem"][aria-checked="true"] {
+  box-shadow: inset 3px 0 0 var(--wy-hazard) !important;
+}
+
+[role="menuitem"][aria-disabled="true"] {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+[role="menuitem"] + [role="separator"] {
+  border-color: var(--wy-rule-subtle) !important;
+}
+
+/* Profile popouts already provide the outer frame. */
+:is([class*="userProfileOuter_"], [class*="outer_c0bea0"][class*="user-profile-popout"]) [role="menu"] {
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+[role="tooltip"] {
+  background: var(--wy-overlay) !important;
+  border: 1px solid var(--wy-rule-strong) !important;
+  border-radius: 2px !important;
+  color: var(--wy-text-bright) !important;
+  box-shadow: 0 10px 28px color-mix(in srgb, var(--wy-void) 78%, transparent) !important;
+}
+
+/* Unread markers use hazard yellow; destructive red remains fault-only. */
+:is(div, span)[class*="unreadBar"],
+:is(div, span)[class*="unreadPill"] {
+  background: var(--wy-hazard) !important;
+  color: var(--wy-text-dark) !important;
+  border-radius: 1px !important;
+  box-shadow: none !important;
+  font-family: var(--wy-font-utility) !important;
+  font-weight: 700 !important;
+}
+
+/* Accessibility: one focus signal per control, never a second perimeter. */
+a:focus-visible {
+  outline: 1px solid var(--wy-hazard) !important;
+  outline-offset: 1px;
+}
+
+:is(button, [role="button"], [role="tab"]):focus-visible {
+  box-shadow: inset 0 -2px 0 var(--wy-hazard) !important;
+  outline: 0 !important;
+}
+
+:is(input, textarea, select, [contenteditable="true"]):focus-visible {
+  box-shadow: none !important;
+  outline: 0 !important;
+}
+
+/* Discord search fields are focus-managed by an outer wrapper. */
+:is(input[placeholder*="search" i], input[placeholder*="find" i]):focus-visible {
+  border-color: transparent !important;
+}
+
+:is([role="menuitem"], [role="option"]):focus-visible {
+  background: var(--wy-selection) !important;
+  outline: 0 !important;
+}
+
+[role="switch"]:focus-visible {
+  border-color: var(--wy-hazard) !important;
+  outline: 0 !important;
+}
+
+:is(button, [role="button"], [role="tab"], [role="menuitem"])[aria-disabled="true"],
+button:disabled {
+  cursor: not-allowed !important;
+  filter: grayscale(0.5);
+  opacity: 0.5 !important;
+}
+
+:is(button, [role="button"], [role="tab"], [role="menuitem"])[aria-pressed="true"] {
+  background: var(--wy-selection) !important;
+  box-shadow: inset 0 -2px 0 var(--wy-hazard) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #channels [class*="link__2ea32"],
+  [data-list-item-id^="guildsnav___"],
+  [class*="channelTextArea"] {
+    transition: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  #channels [class*="modeSelected__2ea32"] [class*="link__2ea32"],
+  [class*="channelTextArea"]:focus-within,
+  [aria-selected="true"],
+  [aria-checked="true"] {
+    outline: 2px solid Highlight !important;
+    outline-offset: -2px;
+  }
+}
+
+/* Current-module compatibility anchors; last verified against Vesktop on 2026-08-05. */
+[class*="spinner_"] [class*="path_"] {
+  stroke: var(--wy-telemetry) !important;
+}
