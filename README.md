@@ -1,6 +1,6 @@
 # Omarchy Weyland-Yutani Theme
 
-A dark industrial Omarchy theme built from smoked machinery, aged terminal bone, hazard yellow, phosphor telemetry, and burnt-orange fault states. Its hard geometry and dense equipment surfaces take their cues from corporate shipboard systems rather than modern glass UI.
+A dark industrial Omarchy theme built from smoked machinery, aged terminal bone, hazard yellow, phosphor telemetry, and burnt-orange fault states. Its restrained geometry and dense equipment surfaces take their cues from corporate shipboard systems rather than modern glass UI.
 
 ## Preview
 
@@ -19,7 +19,7 @@ The link command can be skipped when that theme path already exists.
 
 ## What's Included
 
-- A Hyprland 0.55+ Lua treatment with square equipment geometry, mechanical motion, phosphor shadow, and animated telemetry borders
+- A Hyprland 0.55+ Lua treatment with restrained 6 px equipment-frame rounding, mechanical motion, phosphor shadow, and animated telemetry borders
 - Coordinated Omarchy shell, GTK, launcher, notification, lock-screen, terminal, and editor surfaces
 - Standalone Base24, Zed, VS Code, Helix, Neovim, Obsidian, Pi, and Vencord palette coverage
 - A MU/TH/UR-inspired Vencord interface with operational communications-log anatomy, a phosphor coordinate-grid history surface, an operator dock, crew-manifest navigation, diagnostic overlays, and semantic equipment states

@@ -68,8 +68,8 @@ hl.config({
 	},
 
 	decoration = {
-		-- 1979 corporate hardware has no rounded corners.
-		rounding = 0,
+		-- A restrained radius softens the equipment frames without turning them into glass UI.
+		rounding = 6,
 
 		-- Unfocused windows power down a step, like monitors left running
 		-- in an empty mess hall.
