@@ -43,21 +43,9 @@ With THPM's standard Discord integration enabled, `vencord.theme.css` is install
 
 ## Wallpapers
 
-<table>
-  <tr>
-    <td><img src="backgrounds/01-special-services.png" width="220" alt="Weyland-Yutani Special Services insignia"></td>
-    <td><img src="backgrounds/02-asset-tag.png" width="220" alt="Weyland-Yutani corporate asset tag"></td>
-    <td><img src="backgrounds/03-better-worlds.jpg" width="220" alt="Building Better Worlds corporate mark"></td>
-  </tr>
-  <tr>
-    <td><img src="backgrounds/04-synthetic-network.png" width="220" alt="Weyland-Yutani synthetic network"></td>
-    <td><img src="backgrounds/05-frontier-expansion.jpg" width="220" alt="Weyland-Yutani frontier expansion graphic"></td>
-    <td><img src="backgrounds/06-mother-terminal.jpg" width="220" alt="Retro-futurist MU-TH-UR terminal"></td>
-  </tr>
-  <tr>
-    <td><img src="backgrounds/07-xenomorph-warning.png" width="220" alt="Weyland-Yutani xenomorph warning placard"></td>
-  </tr>
-</table>
+[![Weyland-Yutani visual asset register: Special Services, Corporate Asset Tag, Building Better Worlds, Synthetic Network, Frontier Expansion, MU/TH/UR Terminal, and Xenomorph Warning](wallpaper-contact-sheet.png)](wallpaper-contact-sheet.png)
+
+Full-resolution originals are available in [`backgrounds/`](backgrounds/).
 
 ## Attribution
 
