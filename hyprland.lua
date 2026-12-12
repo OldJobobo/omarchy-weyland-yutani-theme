@@ -94,7 +94,7 @@ hl.config({
 		shadow = {
 			enabled = true,
 			range = 18,
-			render_power = 6,
+			render_power = 4,
 			offset = "0 0",
 			color = "rgba(" .. phosphor .. "38)",
 			color_inactive = "rgba(" .. void .. "66)",
